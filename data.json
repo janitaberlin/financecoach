@@ -1,101 +1,101 @@
 {
- "stand": "07.12.2026, 06:45 Uhr MEZ",
+ "stand": "14.12.2026, 06:45 Uhr MEZ",
  "tabellen": {
   "regionen": [
    {
     "reihenfolge": 1.0,
     "region": "Global",
     "messgroesse": "Aktienfonds, Netto-Fluss",
-    "wert": 17.14,
+    "wert": -7.31,
     "einheit": "Mrd. USD",
-    "zeitraum": "Woche bis 02.12.2026",
-    "vorperiode": -22.73,
-    "schnitt": 13.91,
-    "schnitt_label": "Ø 16 Wochen (eigene Rechnung)",
+    "zeitraum": "Woche bis 09.12.2026",
+    "vorperiode": 17.14,
+    "schnitt": 12.66,
+    "schnitt_label": "Ø 17 Wochen (eigene Rechnung)",
     "vorjahr": null,
-    "quelle": "LSEG Lipper via Reuters",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026",
+    "quelle": "LSEG Lipper via Reuters/BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026",
     "status": "vorläufig"
    },
    {
     "reihenfolge": 2.0,
     "region": "USA",
     "messgroesse": "Aktienfonds, Netto-Fluss",
-    "wert": 0.69,
+    "wert": -20.92,
     "einheit": "Mrd. USD",
-    "zeitraum": "Woche bis 02.12.2026",
-    "vorperiode": -30.57,
-    "schnitt": -1.67,
-    "schnitt_label": "Ø 16 Wochen (eigene Rechnung)",
+    "zeitraum": "Woche bis 09.12.2026",
+    "vorperiode": 0.69,
+    "schnitt": -2.8,
+    "schnitt_label": "Ø 17 Wochen (eigene Rechnung)",
     "vorjahr": null,
-    "quelle": "LSEG Lipper via Reuters",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026",
+    "quelle": "LSEG Lipper via Reuters/BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026",
     "status": "vorläufig"
    },
    {
     "reihenfolge": 3.0,
     "region": "Europa",
     "messgroesse": "Aktienfonds, Netto-Fluss",
-    "wert": 11.65,
+    "wert": 10.44,
     "einheit": "Mrd. USD",
-    "zeitraum": "Woche bis 02.12.2026",
-    "vorperiode": 6.43,
-    "schnitt": 9.4,
-    "schnitt_label": "Ø 15 Wochen (eigene Rechnung)",
+    "zeitraum": "Woche bis 09.12.2026",
+    "vorperiode": 11.65,
+    "schnitt": 9.47,
+    "schnitt_label": "Ø 16 Wochen (eigene Rechnung)",
     "vorjahr": null,
-    "quelle": "LSEG Lipper via Reuters",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026",
+    "quelle": "LSEG Lipper via Reuters/BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026",
     "status": "vorläufig"
    },
    {
     "reihenfolge": 4.0,
     "region": "Asien",
     "messgroesse": "Aktienfonds, Netto-Fluss",
-    "wert": 1.75,
+    "wert": 1.22,
     "einheit": "Mrd. USD",
-    "zeitraum": "Woche bis 02.12.2026",
-    "vorperiode": -2.75,
-    "schnitt": 4.77,
-    "schnitt_label": "Ø 15 Wochen (eigene Rechnung)",
+    "zeitraum": "Woche bis 09.12.2026",
+    "vorperiode": 1.75,
+    "schnitt": 4.55,
+    "schnitt_label": "Ø 16 Wochen (eigene Rechnung)",
     "vorjahr": null,
-    "quelle": "LSEG Lipper via Reuters",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026",
+    "quelle": "LSEG Lipper via Reuters/BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026",
     "status": "vorläufig"
    },
    {
     "reihenfolge": 5.0,
     "region": "Schwellenländer",
     "messgroesse": "Aktienfonds, Netto-Fluss",
-    "wert": 2.1,
+    "wert": -1.26,
     "einheit": "Mrd. USD",
-    "zeitraum": "Woche bis 02.12.2026",
-    "vorperiode": 0.971,
-    "schnitt": 1.52,
-    "schnitt_label": "Ø 14 Wochen (eigene Rechnung)",
+    "zeitraum": "Woche bis 09.12.2026",
+    "vorperiode": 2.1,
+    "schnitt": 1.33,
+    "schnitt_label": "Ø 15 Wochen (eigene Rechnung)",
     "vorjahr": null,
-    "quelle": "LSEG Lipper via Reuters",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026",
+    "quelle": "LSEG Lipper via Reuters/BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026",
     "status": "vorläufig"
    },
    {
     "reihenfolge": 6.0,
     "region": "Japan",
     "messgroesse": "Ausländische Käufe japanischer Aktien",
-    "wert": -468.4,
+    "wert": -260.8,
     "einheit": "Mrd. JPY",
-    "zeitraum": "Woche bis 28.11.2026 (laut Quelle)",
-    "vorperiode": -570.7,
-    "schnitt": 663.4,
-    "schnitt_label": "Ø 7 Wochen (eigene Rechnung)",
+    "zeitraum": "Woche bis 05.12.2026",
+    "vorperiode": -467.0,
+    "schnitt": 547.9,
+    "schnitt_label": "Ø 8 Wochen (eigene Rechnung)",
     "vorjahr": null,
-    "quelle": "Finanzministerium Japan via Newsquawk",
-    "quelle_url": "https://www.newsquawk.com/headlines/japanese-stock-investment-by-foreigners-nov28--4684b-prev--5707b",
-    "stand": "03.12.2026",
+    "quelle": "Finanzministerium Japan via Trading Economics",
+    "quelle_url": "https://tradingeconomics.com/japan/foreign-stock-investment",
+    "stand": "09.12.2026",
     "status": "Sekundärquelle"
    },
    {
@@ -120,234 +120,225 @@
     "reihenfolge": 1.0,
     "segment": "Aktienfonds global",
     "gruppe": "Aktien",
-    "mrd_usd": 17.14,
-    "vorwoche": -22.73,
+    "mrd_usd": -7.31,
+    "vorwoche": 17.14,
     "vorjahr": null,
-    "notiz": "Zufluss nach größtem Abfluss seit 14 Monaten; Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "2. Abfluss in 3 Wochen; Ø 17 Wochen +12,66 (eigene Rechnung); Vorjahreswoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 2.0,
     "segment": "Aktienfonds USA",
     "gruppe": "Aktien",
-    "mrd_usd": 0.69,
-    "vorwoche": -30.57,
+    "mrd_usd": -20.92,
+    "vorwoche": 0.69,
     "vorjahr": null,
-    "notiz": "0,68973 Mrd.; Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "Ø 17 Wochen −2,80 (eigene Rechnung); Vorjahreswoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 3.0,
     "segment": "Aktienfonds Europa",
     "gruppe": "Aktien",
-    "mrd_usd": 11.65,
-    "vorwoche": 6.43,
+    "mrd_usd": 10.44,
+    "vorwoche": 11.65,
     "vorjahr": null,
-    "notiz": "+81 % zur Vorwoche; Vorwoche laut Reuters jetzt 6,43 (bisher gemeldet 7,29); Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "23. Zuflusswoche in Folge; Vorjahreswoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 4.0,
     "segment": "Aktienfonds Asien",
     "gruppe": "Aktien",
-    "mrd_usd": 1.75,
-    "vorwoche": -2.75,
+    "mrd_usd": 1.22,
+    "vorwoche": 1.75,
     "vorjahr": null,
-    "notiz": "Zufluss nach 2 Abflusswochen; Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "Vorjahreswoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 5.0,
     "segment": "Schwellenländer-Aktienfonds",
     "gruppe": "Aktien",
-    "mrd_usd": 2.1,
-    "vorwoche": 0.971,
+    "mrd_usd": -1.26,
+    "vorwoche": 2.1,
     "vorjahr": null,
-    "notiz": "9. Zuflusswoche; überschneidet sich mit Asien; Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "Abfluss nach 9 Zuflusswochen; überschneidet sich mit Asien; Vorjahreswoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 6.0,
     "segment": "Sektor Technologie",
     "gruppe": "Sektoren",
-    "mrd_usd": 0.57,
-    "vorwoche": -7.57,
+    "mrd_usd": 0.63,
+    "vorwoche": 0.57,
     "vorjahr": null,
-    "notiz": "Sektorfonds gesamt +0,085 Mrd. nach −12,94; Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "Vorjahreswoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 7.0,
     "segment": "Sektor Finanzen",
     "gruppe": "Sektoren",
-    "mrd_usd": -1.39,
-    "vorwoche": null,
+    "mrd_usd": -0.998,
+    "vorwoche": -1.39,
     "vorjahr": null,
-    "notiz": "Vorwoche nicht erhoben; Industrie diese Woche nicht gemeldet",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "Vorjahreswoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 8.0,
     "segment": "Energie (Rohstofffonds)",
     "gruppe": "Rohstoffe",
-    "mrd_usd": -0.255,
-    "vorwoche": -0.463,
+    "mrd_usd": -0.106,
+    "vorwoche": -0.255,
     "vorjahr": null,
-    "notiz": "2. Abflusswoche; Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "3. Abflusswoche; Vorjahreswoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 9.0,
     "segment": "Anleihefonds global",
     "gruppe": "Anleihen",
-    "mrd_usd": -4.49,
-    "vorwoche": -3.51,
+    "mrd_usd": -2.04,
+    "vorwoche": -4.49,
     "vorjahr": null,
-    "notiz": "4. Abflusswoche; Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "5. Abflusswoche in Folge; Vorjahreswoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 10.0,
     "segment": "USD-Anleihefonds mittlere Laufzeit",
     "gruppe": "Anleihen",
-    "mrd_usd": -1.41,
-    "vorwoche": null,
+    "mrd_usd": -2.81,
+    "vorwoche": -1.41,
     "vorjahr": null,
-    "notiz": "Vorwoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "Vorjahreswoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 11.0,
-    "segment": "US-Kommunalanleihefonds (lang)",
+    "segment": "US-Kommunalanleihefonds",
     "gruppe": "Anleihen",
-    "mrd_usd": -1.25,
-    "vorwoche": null,
+    "mrd_usd": -1.17,
+    "vorwoche": -1.25,
     "vorjahr": null,
-    "notiz": "Vorwoche nicht erhoben; Hochzins diese Woche nicht gemeldet",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "Diese Woche als „Kommunalanleihefonds“ gemeldet (Vorwoche: lange Laufzeit), Abgrenzung kann abweichen",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 12.0,
-    "segment": "Euro-Anleihefonds",
+    "segment": "Unternehmensanleihefonds",
     "gruppe": "Anleihen",
-    "mrd_usd": -1.13,
-    "vorwoche": -2.73,
+    "mrd_usd": -0.789,
+    "vorwoche": null,
     "vorjahr": null,
-    "notiz": "Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "Euro-Anleihefonds diese Woche nicht gemeldet; Unternehmensanleihefonds neu, Vorwoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 13.0,
     "segment": "Schwellenländer-Anleihefonds",
     "gruppe": "Anleihen",
-    "mrd_usd": -1.27,
-    "vorwoche": -1.42,
+    "mrd_usd": -1.0,
+    "vorwoche": -1.27,
     "vorjahr": null,
-    "notiz": "6. Abflusswoche (eigene Zählung); Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "Vorjahreswoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 14.0,
     "segment": "Geldmarktfonds",
     "gruppe": "Geldmarkt",
-    "mrd_usd": 115.37,
-    "vorwoche": -49.42,
+    "mrd_usd": 33.56,
+    "vorwoche": 115.37,
     "vorjahr": null,
-    "notiz": "erster Zufluss nach 3 Abflusswochen; Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "2. Zuflusswoche; Vorjahreswoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 15.0,
     "segment": "Gold und Edelmetalle",
     "gruppe": "Rohstoffe",
-    "mrd_usd": 0.257,
-    "vorwoche": -2.07,
+    "mrd_usd": 0.758,
+    "vorwoche": 0.257,
     "vorjahr": null,
-    "notiz": "Vorwoche laut Reuters −2,07 (bisher gemeldet −2,14); Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "2. Zuflusswoche in Folge; Vorjahreswoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 16.0,
-    "segment": "Sektor Gesundheit",
+    "segment": "Sektor Industrie",
     "gruppe": "Sektoren",
-    "mrd_usd": 1.39,
-    "vorwoche": -3.04,
+    "mrd_usd": -0.772,
+    "vorwoche": null,
     "vorjahr": null,
-    "notiz": "Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "Gesundheit diese Woche nicht gemeldet; Industrie neu, Vorwoche nicht erhoben",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    },
    {
     "reihenfolge": 17.0,
-    "segment": "Staatsanleihefonds",
+    "segment": "Kurzläufer-Anleihefonds",
     "gruppe": "Anleihen",
-    "mrd_usd": 1.59,
-    "vorwoche": 7.14,
+    "mrd_usd": 3.94,
+    "vorwoche": null,
     "vorjahr": null,
-    "notiz": "Vorjahreswoche nicht erhoben",
-    "zeitraum": "Woche bis 02.12.2026",
-    "quelle": "Reuters/LSEG Lipper",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "stand": "04.12.2026"
+    "notiz": "Staatsanleihefonds diese Woche nicht gemeldet; Kurzläufer neu, Vorwoche nicht erhoben; Darlehensfonds +1,56",
+    "zeitraum": "Woche bis 09.12.2026",
+    "quelle": "Reuters/LSEG Lipper via BNN Bloomberg",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+    "stand": "11.12.2026"
    }
   ],
   "markt": [
-   {
-    "kennzahl": "US-Rendite 10 Jahre",
-    "einheit": "%",
-    "datum": "2026-11-10",
-    "wert": 4.98,
-    "quelle": "FRED (St. Louis Fed)",
-    "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
-   },
    {
     "kennzahl": "US-Rendite 10 Jahre",
     "einheit": "%",
@@ -355,7 +346,7 @@
     "wert": 5.1,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -364,7 +355,7 @@
     "wert": 5.15,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -373,7 +364,7 @@
     "wert": 5.12,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -382,7 +373,7 @@
     "wert": 5.1,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -391,7 +382,7 @@
     "wert": 5.07,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -400,7 +391,7 @@
     "wert": 5.04,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -409,7 +400,7 @@
     "wert": 4.92,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -418,7 +409,7 @@
     "wert": 4.92,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -427,7 +418,7 @@
     "wert": 4.91,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -436,7 +427,7 @@
     "wert": 4.85,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -445,7 +436,7 @@
     "wert": 4.94,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -454,7 +445,7 @@
     "wert": 4.93,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -463,7 +454,7 @@
     "wert": 5.06,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -472,7 +463,7 @@
     "wert": 5.07,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 10 Jahre",
@@ -481,16 +472,52 @@
     "wert": 5.08,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
-    "kennzahl": "US-Rendite 2 Jahre",
+    "kennzahl": "US-Rendite 10 Jahre",
     "einheit": "%",
-    "datum": "2026-11-10",
-    "wert": 4.73,
+    "datum": "2026-12-04",
+    "wert": 5.01,
     "quelle": "FRED (St. Louis Fed)",
-    "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Rendite 10 Jahre",
+    "einheit": "%",
+    "datum": "2026-12-07",
+    "wert": 5.01,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Rendite 10 Jahre",
+    "einheit": "%",
+    "datum": "2026-12-08",
+    "wert": 5.01,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Rendite 10 Jahre",
+    "einheit": "%",
+    "datum": "2026-12-09",
+    "wert": 4.92,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Rendite 10 Jahre",
+    "einheit": "%",
+    "datum": "2026-12-10",
+    "wert": 4.93,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DGS10",
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -499,7 +526,7 @@
     "wert": 4.86,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -508,7 +535,7 @@
     "wert": 4.88,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -517,7 +544,7 @@
     "wert": 4.83,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -526,7 +553,7 @@
     "wert": 4.8,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -535,7 +562,7 @@
     "wert": 4.8,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -544,7 +571,7 @@
     "wert": 4.76,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -553,7 +580,7 @@
     "wert": 4.63,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -562,7 +589,7 @@
     "wert": 4.63,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -571,7 +598,7 @@
     "wert": 4.63,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -580,7 +607,7 @@
     "wert": 4.61,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -589,7 +616,7 @@
     "wert": 4.69,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -598,7 +625,7 @@
     "wert": 4.74,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -607,7 +634,7 @@
     "wert": 4.84,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -616,7 +643,7 @@
     "wert": 4.86,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Rendite 2 Jahre",
@@ -625,34 +652,52 @@
     "wert": 4.86,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
-    "kennzahl": "VIX (Volatilität S&P 500)",
-    "einheit": "Punkte",
-    "datum": "2026-11-10",
-    "wert": 19.46,
+    "kennzahl": "US-Rendite 2 Jahre",
+    "einheit": "%",
+    "datum": "2026-12-04",
+    "wert": 4.79,
     "quelle": "FRED (St. Louis Fed)",
-    "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
+    "abruf": "14.12.2026"
    },
    {
-    "kennzahl": "VIX (Volatilität S&P 500)",
-    "einheit": "Punkte",
-    "datum": "2026-11-11",
-    "wert": 17.49,
+    "kennzahl": "US-Rendite 2 Jahre",
+    "einheit": "%",
+    "datum": "2026-12-07",
+    "wert": 4.79,
     "quelle": "FRED (St. Louis Fed)",
-    "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
+    "abruf": "14.12.2026"
    },
    {
-    "kennzahl": "VIX (Volatilität S&P 500)",
-    "einheit": "Punkte",
-    "datum": "2026-11-12",
-    "wert": 18.7,
+    "kennzahl": "US-Rendite 2 Jahre",
+    "einheit": "%",
+    "datum": "2026-12-08",
+    "wert": 4.83,
     "quelle": "FRED (St. Louis Fed)",
-    "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Rendite 2 Jahre",
+    "einheit": "%",
+    "datum": "2026-12-09",
+    "wert": 4.78,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Rendite 2 Jahre",
+    "einheit": "%",
+    "datum": "2026-12-10",
+    "wert": 4.78,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DGS2",
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -661,7 +706,7 @@
     "wert": 19.3,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -670,7 +715,7 @@
     "wert": 22.91,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -679,7 +724,7 @@
     "wert": 25.46,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -688,7 +733,7 @@
     "wert": 24.56,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -697,7 +742,7 @@
     "wert": 28.44,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -706,7 +751,7 @@
     "wert": 35.89,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -715,7 +760,7 @@
     "wert": 26.62,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -724,7 +769,7 @@
     "wert": 26.36,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -733,7 +778,7 @@
     "wert": 28.29,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -742,7 +787,7 @@
     "wert": 26.8,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -751,7 +796,7 @@
     "wert": 23.81,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -760,7 +805,7 @@
     "wert": 21.96,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -769,7 +814,7 @@
     "wert": 19.26,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -778,7 +823,7 @@
     "wert": 18.38,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "VIX (Volatilität S&P 500)",
@@ -787,34 +832,52 @@
     "wert": 18.46,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
-    "kennzahl": "US-Hochzins-Risikoaufschlag",
-    "einheit": "%-Punkte",
-    "datum": "2026-11-10",
-    "wert": 3.3,
+    "kennzahl": "VIX (Volatilität S&P 500)",
+    "einheit": "Punkte",
+    "datum": "2026-12-04",
+    "wert": 21.67,
     "quelle": "FRED (St. Louis Fed)",
-    "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
+    "abruf": "14.12.2026"
    },
    {
-    "kennzahl": "US-Hochzins-Risikoaufschlag",
-    "einheit": "%-Punkte",
-    "datum": "2026-11-11",
-    "wert": 3.3,
+    "kennzahl": "VIX (Volatilität S&P 500)",
+    "einheit": "Punkte",
+    "datum": "2026-12-07",
+    "wert": 23.26,
     "quelle": "FRED (St. Louis Fed)",
-    "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
+    "abruf": "14.12.2026"
    },
    {
-    "kennzahl": "US-Hochzins-Risikoaufschlag",
-    "einheit": "%-Punkte",
-    "datum": "2026-11-12",
-    "wert": 3.2,
+    "kennzahl": "VIX (Volatilität S&P 500)",
+    "einheit": "Punkte",
+    "datum": "2026-12-08",
+    "wert": 21.83,
     "quelle": "FRED (St. Louis Fed)",
-    "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "VIX (Volatilität S&P 500)",
+    "einheit": "Punkte",
+    "datum": "2026-12-09",
+    "wert": 20.73,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "VIX (Volatilität S&P 500)",
+    "einheit": "Punkte",
+    "datum": "2026-12-10",
+    "wert": 26.23,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS",
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -823,7 +886,7 @@
     "wert": 3.23,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -832,7 +895,7 @@
     "wert": 3.34,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -841,7 +904,7 @@
     "wert": 3.43,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -850,7 +913,7 @@
     "wert": 3.47,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -859,7 +922,7 @@
     "wert": 3.52,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -868,7 +931,7 @@
     "wert": 3.76,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -877,7 +940,7 @@
     "wert": 3.63,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -886,7 +949,7 @@
     "wert": 3.72,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -895,7 +958,7 @@
     "wert": 3.77,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -904,7 +967,7 @@
     "wert": 3.77,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -913,7 +976,7 @@
     "wert": 3.68,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -922,7 +985,7 @@
     "wert": 3.6,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -931,7 +994,7 @@
     "wert": 3.51,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -940,7 +1003,7 @@
     "wert": 3.48,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Hochzins-Risikoaufschlag",
@@ -949,7 +1012,52 @@
     "wert": 3.48,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Hochzins-Risikoaufschlag",
+    "einheit": "%-Punkte",
+    "datum": "2026-12-04",
+    "wert": 3.55,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Hochzins-Risikoaufschlag",
+    "einheit": "%-Punkte",
+    "datum": "2026-12-07",
+    "wert": 3.63,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Hochzins-Risikoaufschlag",
+    "einheit": "%-Punkte",
+    "datum": "2026-12-08",
+    "wert": 3.6,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Hochzins-Risikoaufschlag",
+    "einheit": "%-Punkte",
+    "datum": "2026-12-09",
+    "wert": 3.65,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Hochzins-Risikoaufschlag",
+    "einheit": "%-Punkte",
+    "datum": "2026-12-10",
+    "wert": 3.76,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Dollar, handelsgewichtet (breit)",
@@ -958,7 +1066,7 @@
     "wert": 121.6623,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Dollar, handelsgewichtet (breit)",
@@ -967,7 +1075,7 @@
     "wert": 122.1143,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Dollar, handelsgewichtet (breit)",
@@ -976,7 +1084,7 @@
     "wert": 122.5433,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Dollar, handelsgewichtet (breit)",
@@ -985,7 +1093,7 @@
     "wert": 122.6503,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Dollar, handelsgewichtet (breit)",
@@ -994,7 +1102,7 @@
     "wert": 122.8617,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Dollar, handelsgewichtet (breit)",
@@ -1003,7 +1111,7 @@
     "wert": 122.6097,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Dollar, handelsgewichtet (breit)",
@@ -1012,7 +1120,7 @@
     "wert": 123.1376,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Dollar, handelsgewichtet (breit)",
@@ -1021,7 +1129,7 @@
     "wert": 123.5253,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Dollar, handelsgewichtet (breit)",
@@ -1030,7 +1138,7 @@
     "wert": 123.5978,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Dollar, handelsgewichtet (breit)",
@@ -1039,7 +1147,7 @@
     "wert": 124.0404,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Dollar, handelsgewichtet (breit)",
@@ -1048,7 +1156,7 @@
     "wert": 123.9998,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Dollar, handelsgewichtet (breit)",
@@ -1057,7 +1165,7 @@
     "wert": 124.1034,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "US-Dollar, handelsgewichtet (breit)",
@@ -1066,7 +1174,52 @@
     "wert": 123.9881,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Dollar, handelsgewichtet (breit)",
+    "einheit": "Index",
+    "datum": "2026-11-30",
+    "wert": 124.3334,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Dollar, handelsgewichtet (breit)",
+    "einheit": "Index",
+    "datum": "2026-12-01",
+    "wert": 124.3031,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Dollar, handelsgewichtet (breit)",
+    "einheit": "Index",
+    "datum": "2026-12-02",
+    "wert": 124.4114,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Dollar, handelsgewichtet (breit)",
+    "einheit": "Index",
+    "datum": "2026-12-03",
+    "wert": 124.6154,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "US-Dollar, handelsgewichtet (breit)",
+    "einheit": "Index",
+    "datum": "2026-12-04",
+    "wert": 124.5892,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "Yen je US-Dollar",
@@ -1075,7 +1228,7 @@
     "wert": 157.99,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "Yen je US-Dollar",
@@ -1084,7 +1237,7 @@
     "wert": 158.76,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "Yen je US-Dollar",
@@ -1093,7 +1246,7 @@
     "wert": 159.6,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "Yen je US-Dollar",
@@ -1102,7 +1255,7 @@
     "wert": 159.93,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "Yen je US-Dollar",
@@ -1111,7 +1264,7 @@
     "wert": 159.65,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "Yen je US-Dollar",
@@ -1120,7 +1273,7 @@
     "wert": 159.27,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "Yen je US-Dollar",
@@ -1129,7 +1282,7 @@
     "wert": 159.25,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "Yen je US-Dollar",
@@ -1138,7 +1291,7 @@
     "wert": 159.76,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "Yen je US-Dollar",
@@ -1147,7 +1300,7 @@
     "wert": 158.76,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
    },
    {
     "kennzahl": "Yen je US-Dollar",
@@ -1156,21 +1309,66 @@
     "wert": 159.28,
     "quelle": "FRED (St. Louis Fed)",
     "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-    "abruf": "07.12.2026"
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "Yen je US-Dollar",
+    "einheit": "JPY",
+    "datum": "2026-11-30",
+    "wert": 159.74,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "Yen je US-Dollar",
+    "einheit": "JPY",
+    "datum": "2026-12-01",
+    "wert": 160.46,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "Yen je US-Dollar",
+    "einheit": "JPY",
+    "datum": "2026-12-02",
+    "wert": 160.95,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "Yen je US-Dollar",
+    "einheit": "JPY",
+    "datum": "2026-12-03",
+    "wert": 160.87,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
+    "abruf": "14.12.2026"
+   },
+   {
+    "kennzahl": "Yen je US-Dollar",
+    "einheit": "JPY",
+    "datum": "2026-12-04",
+    "wert": 160.55,
+    "quelle": "FRED (St. Louis Fed)",
+    "quelle_url": "https://fred.stlouisfed.org/series/DEXJPUS",
+    "abruf": "14.12.2026"
    }
   ],
   "signale": [
    {
     "signal": "US-Geldmarktfonds (ICI)",
     "art": "Vermögensveränderung",
-    "wert": 96.74,
+    "wert": 15.18,
     "einheit": "Mrd. USD",
-    "zeitraum": "8 Tage bis 02.12.2026",
+    "zeitraum": "Woche bis 09.12.2026",
     "quelle": "ICI",
     "quelle_url": "https://www.ici.org/research/stats/mmf",
-    "stand": "03.12.2026",
+    "stand": "10.12.2026",
     "konfidenz": "hoch",
-    "notiz": "Bestand 8,076 Bio. USD (24.11.: 7,979 Bio.); privat +3,41, institutionell +93,33 Mrd.; Vorwert im Dashboard −35,72 Mrd. (Woche bis 11.11.)"
+    "notiz": "Bestand 8,091 Bio. USD (Rekord; 02.12.: 8,076 Bio.); privat +11,84, institutionell +3,34 Mrd.; Vorwert +96,74 Mrd. (8 Tage bis 02.12.)"
    },
    {
     "signal": "US-ETFs gesamt",
@@ -1182,7 +1380,7 @@
     "quelle_url": "https://www.investmentnews.com/etfs/us-etf-inflows-hit-202bn-for-second-straight-month-as-equity-demand-holds/269272",
     "stand": "02.12.2026",
     "konfidenz": "hoch",
-    "notiz": "Oktober 203,8 Mrd.; seit Jahresbeginn ca. 1,94 Bio.; State Street ca. 204 Mrd.; FactSet 229,8 Mrd. (andere Abgrenzung); Wochenwerte nicht gefunden; Vorwert Woche bis 06.11.: +54,1"
+    "notiz": "Oktober 203,8 Mrd.; seit Jahresbeginn ca. 1,94 Bio.; State Street ca. 204 Mrd.; Woche 30.11.–04.12.: −7,59 Mrd. in 78 großen ETFs (Unusual Whales, Schätzung; IVV −8,41, QQQ −3,92)"
    },
    {
     "signal": "US-ETF-Handelsvolumen pro Tag",
@@ -1199,14 +1397,14 @@
    {
     "signal": "US-Spot-Bitcoin-ETFs",
     "art": "Netto-Fluss",
-    "wert": -1.8,
+    "wert": 0.809,
     "einheit": "Mrd. USD",
-    "zeitraum": "Woche bis 04.12.2026",
-    "quelle": "crypto.news (Farside/SoSoValue)",
-    "quelle_url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/",
-    "stand": "05.12.2026",
+    "zeitraum": "07.–09.12.2026 (3 Handelstage; 10./11.12. nicht erhoben)",
+    "quelle": "The Block; Crypto Briefing (SoSoValue)",
+    "quelle_url": "https://cryptobriefing.com/bitcoin-etfs-three-day-inflows-810-million/",
+    "stand": "10.12.2026",
     "konfidenz": "mittel",
-    "notiz": "6. Abflusswoche (eigene Zählung); Vorwoche −1,64; Tage: −423,5 / −314,4 / +190,2 / −715,6 / −535,7 Mio.; IBIT −1,54 Mrd.; November −6,2 Mrd. (The Block, Rekordmonat)"
+    "notiz": "Tage: +213,9 / +418,1 (größter seit 21.10.) / +177,1 Mio.; Vorwoche 30.11.–04.12.: −1,80 Mrd. (6. Abflusswoche; 6 Wochen zusammen −7,8 Mrd.)"
    },
    {
     "signal": "US-Spot-Ether-ETFs",
@@ -1218,31 +1416,31 @@
     "quelle_url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/",
     "stand": "05.12.2026",
     "konfidenz": "mittel",
-    "notiz": "Vorwoche −0,287; Abfluss an allen 5 Tagen; ETHA −271 Mio."
+    "notiz": "Vorwoche −0,287; 08.12.: −10,4 Mio. (The Block); Woche 07.–11.12. nicht erhoben"
    },
    {
     "signal": "Indien: ausländische Käufe von Aktien",
     "art": "Netto-Fluss",
-    "wert": 154000.0,
+    "wert": 12733.0,
     "einheit": "Crore INR",
-    "zeitraum": "02.–27.11.2026 (gerundet: 1,54 Lakh Crore)",
-    "quelle": "NSDL via Deccan Herald (PTI)",
-    "quelle_url": "https://www.deccanherald.com/business/fpis-make-record-rs-154-lakh-crore-investment-in-indian-equities-in-november-4235203",
-    "stand": "29.11.2026",
+    "zeitraum": "01.–04.12.2026 (4 Handelstage)",
+    "quelle": "NSDL via All India Radio (newsonair)",
+    "quelle_url": "https://newsonair.gov.in/fpis-infuse-%E2%82%B912733-crore-into-indian-equities-in-december/",
+    "stand": "06.12.2026",
     "konfidenz": "mittel",
-    "notiz": "Rekordmonat (bisher 60.358 Crore, Nov. 2020); Kotak Neo bis 25.11.: über 1,22 Lakh Crore (Abgrenzung unklar); Vorwert Börsen-Vorabdaten 02.–19.11.: +101.641; Oktober −34.843"
+    "notiz": "Vorwert November: +1,54 Lakh Crore (Rekordmonat, 02.–27.11.); Oktober −34.843"
    },
    {
     "signal": "Japan: ausländische Käufe von Aktien",
     "art": "Netto-Fluss",
-    "wert": -468.4,
+    "wert": -260.8,
     "einheit": "Mrd. JPY",
-    "zeitraum": "Woche bis 28.11.2026 (laut Quelle)",
-    "quelle": "Finanzministerium Japan via Newsquawk (Sekundärquelle)",
-    "quelle_url": "https://www.newsquawk.com/headlines/japanese-stock-investment-by-foreigners-nov28--4684b-prev--5707b",
-    "stand": "03.12.2026",
+    "zeitraum": "Woche bis 05.12.2026",
+    "quelle": "Finanzministerium Japan via Trading Economics (Sekundärquelle)",
+    "quelle_url": "https://tradingeconomics.com/japan/foreign-stock-investment",
+    "stand": "09.12.2026",
     "konfidenz": "niedrig",
-    "notiz": "Vorwoche laut Quelle −570,7 (vorher gemeldet −571,6); 4. Verkaufswoche in Folge"
+    "notiz": "Vorwoche −467,0 (revidiert; vorher gemeldet −468,4); 5. Verkaufswoche in Folge (eigene Zählung)"
    },
    {
     "signal": "Aktienfonds global (BofA/EPFR)",
@@ -1283,6 +1481,24 @@
   ],
   "stress": [
    {
+    "ereignis": "Alceon (Australien): Immobilienkredit-Fonds frieren Rückgaben ein",
+    "datum": "09.12.2026",
+    "groesse": "Masterfonds ca. 970 Mio. AUD; zweiter Fonds nicht benannt; Australien insgesamt ca. 10 Mrd. AUD mit Rückgabegrenzen (unbestätigte Schätzung)",
+    "ursache": "Liquiditätsdruck im Immobiliensektor",
+    "reaktion": "Rückgaben bis März ausgesetzt; ähnliche Grenzen bei Centuria Bass, MA Financial (1 % je Monat); ASIC schlägt strengere Regeln vor (13.12.)",
+    "quelle": "Fixed Income News Australia; Reuters via WNCY, Dez. 2026",
+    "quelle_url": "https://www.fixedincomenews.com.au/alceon-freezes-withdrawals-from-property-credit-funds-as-liquidity-squeeze-spreads/"
+   },
+   {
+    "ereignis": "Principal Financial: 401(k)-Konten nach Cyberangriff nicht erreichbar",
+    "datum": "seit 03.12.2026",
+    "groesse": "42.000 Pläne, über 11 Mio. Teilnehmer; Zahl der Betroffenen nicht bekannt",
+    "ursache": "Cyberangriff (verdächtige Aktivität 02.12.)",
+    "reaktion": "Keine Auszahlungen oder Änderungen möglich (Stand 12.12.); Vermögen laut Firma investiert; US-Arbeitsministerium ermittelt; Aktie 10.12. −8,7 % (Trefis)",
+    "quelle": "WMUR/CNN, 12.12.2026",
+    "quelle_url": "https://wmur.com/article/principal-financial-outage-retirement-accounts-cyber-incident/74683880"
+   },
+   {
     "ereignis": "Blackstone Private Credit Fund (BCRED): Rückgaben begrenzt",
     "datum": "04.12.2026",
     "groesse": "Fonds 74,5 Mrd. USD; Rückgabewünsche ca. 9 % der Anteile (Vorquartal ca. 10 %)",
@@ -1301,13 +1517,13 @@
     "quelle_url": "https://www.bloomberg.com/news/articles/2026-12-03/cliffwater-caps-fund-for-fourth-straight-quarter-as-15-want-out"
    },
    {
-    "ereignis": "Krypto: Bitcoin unter 50.000 USD, Zwangsliquidationen",
-    "datum": "03./04.12.2026",
-    "groesse": "03.12.: Long-Liquidationen ca. 1,45 Mrd. USD (zweitgrößte seit 2021, CoinGlass), alle Kryptowerte über 2,7 Mrd.; 04.12.: ca. 952 Mio.",
+    "ereignis": "Krypto: Bitcoin bis 41.400 USD, Zwangsliquidationen",
+    "datum": "03.–05.12.2026",
+    "groesse": "03.12.: Long-Liquidationen ca. 1,45 Mrd. USD (CoinGlass); 05.12.: 2,20 Mrd. in 24 Std. (CoinGlass), anderer Dienst 3,91 Mrd.",
     "ursache": "Meldungen zu Schwächen in Kryptografie (KI-Labore, NSA-Hinweis); Bitcoin mehr als 60 % unter Hoch (über 126.000 USD, Okt. 2025)",
-    "reaktion": "Bitcoin erstmals seit 14.02.2024 unter 50.000 USD; Spot-Bitcoin-ETFs Woche −1,80 Mrd. USD",
-    "quelle": "Yahoo Finance 04.12.; crypto.news 05.12.2026",
-    "quelle_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-50k-first-213205600.html"
+    "reaktion": "Bitcoin 05.12. −13,8 % auf ca. 41.400 USD, tiefster Stand seit Januar 2024; Spot-Bitcoin-ETFs Woche bis 04.12. −1,80 Mrd., 07.–09.12. +0,81 Mrd. USD",
+    "quelle": "Political.org 05.12.; The Block 09.12.2026",
+    "quelle_url": "https://political.org/2026/12/05/bitcoin-falls-13-8-to-41399-lowest-level-since-january-2024-as-quantum-fears-and-liquidations-hit-crypto/"
    },
    {
     "ereignis": "Ghana: Cyberangriff auf Bankensystem",
@@ -1326,18 +1542,69 @@
     "reaktion": "First Citizens übernimmt; Kosten Einlagensicherung über 1,8 Mrd. USD (FDIC); 7. US-Bankpleite 2026, größte seit April 2024",
     "quelle": "Bisnow; Yahoo Finance, Dez. 2026",
     "quelle_url": "https://www.bisnow.com/news/national/capital-markets/united-fidelity-bank-fails-after-apartment-loan-book-sours"
-   },
-   {
-    "ereignis": "Fed-Finanzstabilitätsbericht: Private Credit",
-    "datum": "13.11.2026 (Datenstand ca. 28.10.)",
-    "groesse": "Private-Credit-Vehikel über 2,6 Bio. USD Vermögen, davon ca. 1,5 Bio. Kredite an US-Firmen; Bankzusagen an Nichtbanken über 2,8 Bio. USD (Q2), davon ca. ein Viertel an PE-Fonds, BDCs und Private-Credit-Vehikel",
-    "ursache": "Ausfallrate laut Fed seit dem letzten Bericht netto gestiegen, am oberen Ende der kurzen Historie; erhöhte PIK-Nutzung (Zinszahlung in neuen Schuldtiteln)",
-    "reaktion": "Bankkredite an Nichtbanken +22 % im Jahr bis Juni (OCC); kein einzelnes Ausfallereignis, sondern Aufsichtsbefund",
-    "quelle": "Federal Reserve via Fixed Income News Australia 17.11. (Sekundärquelle)",
-    "quelle_url": "https://www.fixedincomenews.com.au/fed-flags-rising-private-credit-defaults-and-deepening-bank-links/"
    }
   ],
   "neu": [
+   {
+    "datum": "14.12.2026",
+    "bereich": "Überblick/CEO/Ausblick",
+    "aenderung": "Kacheln, CEO-Punkte und Ausblick für KW 50/51 neu: Fed +0,25, S&P 500 Woche −3,2 %, Nikkei −3,76 %, Öl −7 %; Termine EZB/BoE 17.12., BoJ 18.12.",
+    "quelle": "AP, Reuters, Greenleaf Trust, IBTimes"
+   },
+   {
+    "datum": "14.12.2026",
+    "bereich": "Anthropic",
+    "aenderung": "ANT 11.12.: 121,64 USD (+4,68 %; Woche −3,5 %); Nscale pausiert Rechenzentrum; Amodei-Aussage 07.12.; Schlusskurse 07.–09.12. nicht gefunden",
+    "quelle": "AAII, Motley Fool, StockAnalysis"
+   },
+   {
+    "datum": "14.12.2026",
+    "bereich": "Top-Bewegungen",
+    "aenderung": "Indizes und Mag7+ANT für 11.12.; S&P-500-Rangliste nur für 10.12. gefunden; Nasdaq-100 und DAX nur Teillisten; Euro Stoxx 50 und Volumen nicht erhoben",
+    "quelle": "AP, TechFlow, Trefis, Trading Economics"
+   },
+   {
+    "datum": "14.12.2026",
+    "bereich": "Woche/Regionen",
+    "aenderung": "Lipper bis 09.12.: Aktienfonds −7,31 Mrd., USA −20,92, Europa +10,44, Asien +1,22, Schwellenländer −1,26; Geldmarkt +33,56; Japan −260,8 Mrd. JPY",
+    "quelle": "Reuters/LSEG Lipper, Trading Economics"
+   },
+   {
+    "datum": "14.12.2026",
+    "bereich": "Signale",
+    "aenderung": "ICI +15,18 Mrd. (8,091 Bio.); Bitcoin-ETFs 07.–09.12. +0,81 Mrd.; Indien Dez. (1.–4.12.) +12.733 Crore; US-ETF-Woche bis 04.12. −7,59 Mrd. (Schätzung)",
+    "quelle": "ICI, The Block, NSDL, Unusual Whales"
+   },
+   {
+    "datum": "14.12.2026",
+    "bereich": "ETF-Flüsse",
+    "aenderung": "Gold-ETFs November (WGC): weltweit −1,6 Mrd., Europa −0,71, Asien −0,006 Mrd. USD; neue Zeile „Gold-ETFs weltweit“",
+    "quelle": "World Gold Council"
+   },
+   {
+    "datum": "14.12.2026",
+    "bereich": "Leitzinsen",
+    "aenderung": "Fed 09.12.: +0,25 auf 4,00–4,25 %; SNB 10.12. unverändert 0 %; Erwartungen EZB/BoE/BoJ ergänzt",
+    "quelle": "Greenleaf Trust, investingLive, Reuters"
+   },
+   {
+    "datum": "14.12.2026",
+    "bereich": "Ereignisse/Big Three",
+    "aenderung": "Neu: Fed/Inflation, Nvidia-10-Q, Nscale, Israel/Öl, Cyberwelle (Principal, LG Energy, Transnet), Bitcoin 41.400 USD, Alceon; Principal Financial in Big Three (24,2 %); L3Harris und HPE nach 30 Tagen entfernt",
+    "quelle": "siehe Quellen je Zeile"
+   },
+   {
+    "datum": "14.12.2026",
+    "bereich": "Stress",
+    "aenderung": "Neu: Alceon (Australien), Principal-Ausfall; Krypto aktualisiert; Fed-Finanzstabilitätsbericht (13.11.) nach 30 Tagen entfernt",
+    "quelle": "Fixed Income News Australia, WMUR, Political.org"
+   },
+   {
+    "datum": "14.12.2026",
+    "bereich": "Risiko-Anzeiger",
+    "aenderung": "FRED bis 10.12. (Renditen, VIX, Hochzins) bzw. 04.12. (Dollar, Yen): VIX 26,23, 10J 4,93 %, Aufschlag 3,76",
+    "quelle": "FRED"
+   },
    {
     "datum": "07.12.2026",
     "bereich": "Anthropic",
@@ -1517,66 +1784,6 @@
     "bereich": "Top-Bewegungen",
     "aenderung": "Neu für 19.11.: Indizes, Mag7, S&P 500, Nasdaq 100, DAX, Euro Stoxx 50; Nikkei 20.11. intraday",
     "quelle": "Reuters, dpa-AFX, aktiencheck, ad-hoc-news, MarketScreener"
-   },
-   {
-    "datum": "20.11.2026",
-    "bereich": "Ereignisse",
-    "aenderung": "Neu: Anthropic-Börsengang, Huthi-Angriff PIF-Turm Riad, US-IT-Ausfälle/JPMorgan-Dienstleister, AMD/Hunterbrook, BASF/Evonik; entfernt (älter als 14 Tage): Binance-Hack, Alphabet 29.10., GENIUS Act; Tanker New Orleans (13.11.) aus Platzgründen entfernt",
-    "quelle": "Reuters, The National, ABC7, dpa-AFX"
-   },
-   {
-    "datum": "20.11.2026",
-    "bereich": "Marktdaten",
-    "aenderung": "FRED: VIX 24,56 (18.11.), Hochzins-Aufschlag 3,47 (18.11.), Rendite 10 J. 5,10 % (17.11.), 2 J. 4,80 % (18.11.); Dollar/Yen ohne neue Werte",
-    "quelle": "FRED"
-   },
-   {
-    "datum": "20.11.2026",
-    "bereich": "Signale, Regionen",
-    "aenderung": "Japan: Ausländer −224,1 Mrd. JPY (Woche bis 14.11.); Indien +101.641 Crore (bis 19.11.); Bitcoin-ETFs 17./18.11. −546 Mio. USD; ICI und Lipper ohne neue Woche",
-    "quelle": "rallies.ai (MoF), Tapetide, TokenPost"
-   },
-   {
-    "datum": "19.11.2026",
-    "bereich": "Anthropic",
-    "aenderung": "ANT-Handelsstart ergänzt: erster Kurs 111,50 USD (17:48 MEZ), Hoch/Tief, Stand 18:30 MEZ, Volumen, Amazon/Alphabet und Marktumfeld intraday",
-    "quelle": "StockAnalysis, StockTitan, Yahoo Finance"
-   },
-   {
-    "datum": "19.11.2026",
-    "bereich": "Diagramme, Top-Bewegungen",
-    "aenderung": "Neu: Top-Aktienbewegungen (Indizes, Mag7, Gewinner/Verlierer), Leitzinsen, Mag7-Gewicht; Diagramme zu ETF-Flüssen, Gold-ETFs, Lipper vs. Durchschnitt, Big Three, Märkten",
-    "quelle": "CNBC/Stocktitan, Motley Fool, Trefis, EZB, investingLive, CaixaBank"
-   },
-   {
-    "datum": "19.11.2026",
-    "bereich": "Ereignisse",
-    "aenderung": "Tanker New Orleans: Zahlen abgeglichen (197 an Bord inkl. Crew vs. ca. 129 Passagiere; 32 ins Krankenhaus, 8 am 14.11. noch dort)",
-    "quelle": "PBS/AP 14.11.2026; Cruise Industry News 13./14.11.2026"
-   },
-   {
-    "datum": "19.11.2026",
-    "bereich": "Ereignisse, Big Three",
-    "aenderung": "Ergänzt: GENIUS Act/OCC-Regel (gilt ab 18.01.2027) mit Tether, Circle und Reserven; Take-Two-Aktionäre korrigiert (alle Vanguard-Einheiten, Big Three ca. 27,6 %)",
-    "quelle": "Mayer Brown, BDO/Tether, NY Fed, 13F"
-   },
-   {
-    "datum": "19.11.2026",
-    "bereich": "Ereignisse, Big Three",
-    "aenderung": "Ergänzt: Alphabet −12,6 % (29.10.), Binance-Hack (29.10.), Nvidia/Huang (12.11.); neue Übersicht „Big Three“ mit Prüfung der Instagram-Angaben",
-    "quelle": "Fortune, CoinDesk, Al Jazeera, 13F-Daten"
-   },
-   {
-    "datum": "19.11.2026",
-    "bereich": "Ereignisse",
-    "aenderung": "Neuer Bereich „Ereignisse und wer dahinter steht“: Tanker New Orleans, FAA-Flugstopp, Microsoft-Ausfall, GTA VI, Iran/Hormus-Kabel, Gläubiger der USA",
-    "quelle": "PBS/AP, Al Jazeera, Reuters, Stocktwits, 13F"
-   },
-   {
-    "datum": "19.11.2026",
-    "bereich": "Aufbau",
-    "aenderung": "Seite nach drei Fragen geordnet (Was passiert, Wo fließt Geld hin, Wie schütze ich mich); Kacheln oben als Stichpunkte mit unverbindlichem Hinweis; neue Kachel Anthropic-Börsengang und Ausblick; neue Bereiche ETF-Flüsse Oktober und Prüfpunkte; Titel jetzt „Finance Coach“; Kacheln mit kurzen Stichpunkten",
-    "quelle": "State Street, TD Securities, World Gold Council, Report"
    }
   ],
   "termine": [
@@ -1620,274 +1827,282 @@
   "ceo": [
    {
     "nr": 1,
-    "thema": "Geldmarktfonds (Einzelwoche)",
-    "aussage": "Geldmarktfonds erhielten in der Woche bis 02.12. weltweit 115,37 Mrd. USD nach −49,42 Mrd. in der Vorwoche, der erste Zufluss seit vier Wochen. ICI meldet für US-Geldmarktfonds einen Bestand von 8,076 Bio. USD (+96,74 Mrd.). Einzelwoche, Daten bis Mittwoch.",
-    "beobachten": "Lipper-Woche bis 09.12. (Fr. 11.12.)",
-    "quelle": "LSEG Lipper via Reuters; ICI, 03./04.12.2026",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
+    "thema": "US-Aktienfonds (Einzelwoche)",
+    "aussage": "US-Aktienfonds verloren in der Woche bis 09.12. netto 20,92 Mrd. USD nach +0,69 Mrd. in der Vorwoche; der Schnitt der letzten 17 Wochen liegt bei −2,80 Mrd. (eigene Rechnung). Weltweit flossen 7,31 Mrd. ab, Europa-Aktienfonds erhielten zum 23. Mal in Folge Geld (+10,44 Mrd.). Einzelwoche, Daten bis Mittwoch.",
+    "beobachten": "Lipper-Woche bis 16.12. (Fr. 18.12.)",
+    "quelle": "LSEG Lipper via Reuters/BNN Bloomberg, 11.12.2026",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/"
    },
    {
     "nr": 2,
-    "thema": "Bitcoin und Krypto-ETFs",
-    "aussage": "Bitcoin fiel am 04.12. erstmals seit Februar 2024 unter 50.000 USD, mehr als 60 % unter dem Hoch von Oktober 2025. Spot-Bitcoin-ETFs verloren in der Woche 1,80 Mrd. USD (Vorwoche −1,64), im November 6,2 Mrd. (Rekordmonat).",
-    "beobachten": "Ob der Abfluss im Dezember anhält",
-    "quelle": "Yahoo Finance; crypto.news; The Block, 01.–05.12.2026",
-    "quelle_url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/"
+    "thema": "Fed und US-Aktien",
+    "aussage": "Die Fed erhöhte am 09.12. einstimmig um 0,25 Punkte auf 4,00–4,25 % und signalisiert zwei weitere Erhöhungen 2027 (Median Ende 2027: 4,50–4,75 %). Am 10.12. fiel der S&P 500 um 2,9 %; in der Woche verlor er 3,2 % auf 7.066,17 Punkte (Vorwoche ±0,0 %).",
+    "beobachten": "BoE und EZB 17.12., BoJ 18.12.",
+    "quelle": "Greenleaf Trust 09.12.; AP via La Nación 11.12.2026",
+    "quelle_url": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/"
    },
    {
     "nr": 3,
-    "thema": "KI-Werte und Nvidia",
-    "aussage": "Am 04.12. fiel der Nasdaq um 2,37 %, Nvidia um 7,81 % nach der Verschiebung des Quartalsberichts. Auslöser war zudem ein WSJ-Bericht: OpenAI liegt mit ca. 50 Mrd. USD Jahresumsatzrate ca. 20 % unter dem internen Ziel.",
-    "beobachten": "Nvidia-10-Q bis 09.12.",
-    "quelle": "Kiplinger; Hardware Busters; StockAnalysis nach WSJ",
-    "quelle_url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+    "thema": "Japan: Nikkei −3,76 % an einem Tag",
+    "aussage": "Der Nikkei 225 fiel am 11.12. um 3,76 % auf 57.564,61 Punkte (Vortag +0,77 %), belastet von KI-Finanzierungssorgen (SoftBank zeitweise ca. −7 %). Ausländer verkauften in der Woche bis 05.12. japanische Aktien für 260,8 Mrd. JPY (Vorwoche −467,0); der Yen lag bei ca. 161 je USD.",
+    "beobachten": "BoJ-Entscheid 18.12. (+0,25 erwartet)",
+    "quelle": "IBTimes Australia; Finanzministerium Japan via Trading Economics; TheStreet",
+    "quelle_url": "https://www.ibtimes.com.au/japanese-shares-fall-ai-funding-rate-fears-1880273"
    },
    {
     "nr": 4,
-    "thema": "Anthropic (ANT)",
-    "aussage": "ANT schloss am 04.12. bei 126,00 USD, +51,8 % zum Ausgabepreis von 83 USD und +37,1 % zur Vorwoche (91,88 USD). Nasdaq bestätigte die Aufnahme in den Nasdaq-100 zum 21.12.; ab 15.12. werden bis zu 303 Mio. weitere Aktien handelbar.",
-    "beobachten": "Lock-up 15.12.; Nasdaq-100 21.12.",
-    "quelle": "Kiplinger; 24/7 Wall St.; Blockonomi, 04.12.2026",
-    "quelle_url": "https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/"
+    "thema": "Öl nach Regierungswechsel in Israel",
+    "aussage": "Brent fiel am 11.12. um 5,9 % auf 84,87 USD (13:25 MEZ), den tiefsten Stand seit August; in der Woche verloren Brent und WTI je ca. 7 % (Vorwoche Brent 91,63 USD). Auslöser: Gadi Eisenkot löste Benjamin Netanjahu ab, das US-Repräsentantenhaus stimmte für eine Begrenzung des Iran-Kriegs.",
+    "beobachten": "Angriffe um Hormus (6 Tanker in 4 Tagen bis 07.12.)",
+    "quelle": "Reuters via Virginia Business, 11.12.2026",
+    "quelle_url": "https://virginiabusiness.com/oil-falls-after-us-house-vote-iran-war-netanyahu-ouster/"
    },
    {
     "nr": 5,
-    "thema": "US-Arbeitsmarkt und Fed",
-    "aussage": "Die USA verloren im November 6.000 Stellen (Konsens +90.000); September und Oktober wurden um zusammen 78.000 gesenkt. Eine Fed-Erhöhung um 0,25 Punkte am 09.12. bleibt zu 94,6 % eingepreist.",
-    "beobachten": "Fed-Entscheid und Ausblick 09.12.",
-    "quelle": "Kiplinger; CME FedWatch via Real Estate News, 04.12.2026",
-    "quelle_url": "https://www.realestatenews.com/2026/12/04/fed-rate-hike-still-in-play-despite-disappointing-jobs-data"
+    "thema": "Anthropic (ANT)",
+    "aussage": "ANT schloss am 11.12. bei 121,64 USD, +46,6 % zum Ausgabepreis 83 USD und −3,5 % zur Vorwoche (126,00 USD, eigene Rechnung). Nscale pausiert den Bau des Anthropic-Rechenzentrums in West Virginia bis zur Finanzierung (erwartet Q1 2027). Ab Di. 15.12. werden bis zu 303 Mio. weitere Aktien handelbar; Nasdaq-100-Aufnahme am 21.12.",
+    "beobachten": "Lock-up 15.12.; Nasdaq-100 21.12.",
+    "quelle": "AAII; StockAnalysis; Newsquawk, 10.–12.12.2026",
+    "quelle_url": "https://www.aaii.com/investingideas/article/578355-why-anthropic-pbc8217s-ant-stock-is-down-569"
    }
   ],
   "ueberblick_text": [
    {
     "ebene": "Anthropic-Börsengang",
-    "zeitraum": "Erster Handelstag Do. 19.11.2026, Nasdaq (ANT); Stand Schluss Fr. 04.12.",
-    "kernsatz": "ANT schloss am 04.12. bei 126,00 USD, 51,8 % über dem Ausgabepreis.",
+    "zeitraum": "Erster Handelstag Do. 19.11.2026, Nasdaq (ANT); Stand Schluss Fr. 11.12.",
+    "kernsatz": "ANT schloss am 11.12. bei 121,64 USD, 46,6 % über dem Ausgabepreis und 3,5 % unter der Vorwoche.",
     "punkte": [
      "Ausgabepreis: 83 USD (Spanne 70–78)",
      "Erster Schluss 19.11.: 97,17 USD (+17,1 %)",
-     "Tief 25.11.: 73,85 USD (intraday)",
-     "Rekordschluss 03.12.: 121,04 USD",
-     "Schluss 04.12.: 126,00 USD (+51,8 %)",
-     "Nasdaq-100 ab 21.12.: bestätigt"
+     "Rekordschluss 04.12.: 126,00 USD",
+     "Schluss 11.12.: 121,64 USD (+46,6 %)",
+     "Woche: −3,5 % (Vorwoche +37,1 %)",
+     "Lock-up Di. 15.12.: bis 303 Mio. Aktien"
     ],
     "hinweise": [
      "ANT notiert in USD: EUR/USD-Risiko",
-     "Lock-ups 15.12., 05.01., 19.01. beachten",
+     "Nasdaq-100-Aufnahme 21.12.: Pflichtkäufe",
      "Anteil eines Einzeltitels am Depot prüfen"
     ],
-    "quelle": "Kiplinger; 24/7 Wall St.; Blockonomi; Investing.com",
-    "quelle_url": "https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/"
+    "quelle": "AAII; Motley Fool; Newsquawk; StockAnalysis",
+    "quelle_url": "https://www.aaii.com/investingideas/article/578355-why-anthropic-pbc8217s-ant-stock-is-down-569"
    },
    {
     "ebene": "Tag",
-    "zeitraum": "Fr. 04.12.2026 (US-Schluss)",
-    "kernsatz": "KI-Werte fielen nach OpenAI-Bericht und Nvidia-Verzögerung; der Arbeitsmarkt schrumpfte.",
+    "zeitraum": "Fr. 11.12.2026 (US-Schluss)",
+    "kernsatz": "Tech-Werte erholten sich, Öl fiel nach dem Regierungswechsel in Israel um rund 6 %.",
     "punkte": [
-     "S&P 500: 7.297 Punkte (−1,47 %)",
-     "Nasdaq: −2,37 %, Dow: −0,77 %",
-     "Nvidia: −7,81 % (10-Q verschoben)",
-     "10J-Rendite: 5,02 % (−5 Bp.)",
-     "Gold: 3.783 USD (+0,33 %)",
-     "US-Stellen Nov.: −6.000 (Konsens +90.000)"
+     "S&P 500: 7.066 Punkte (+0,28 %)",
+     "Nasdaq: +1,09 %, Dow: −0,31 %",
+     "Broadcom: +8,7 % (KI-Prognose 2027)",
+     "Brent: 84,87 USD (−5,9 %, mittags)",
+     "Gold: 3.722 USD (+0,1 %)",
+     "Nikkei: −3,76 % (KI-Finanzierungssorgen)"
     ],
     "hinweise": [
-     "Tech-Gewicht im ETF-Depot prüfen",
-     "Anleihe-Laufzeit vor Fed-Termin prüfen"
+     "Energie-Anteil im ETF-Depot prüfen",
+     "Einzeltage nicht als Trend werten"
     ],
-    "quelle": "Yahoo Finance; AP; Kiplinger",
-    "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    "quelle": "AP via La Nación; TechFlow; Reuters; Finviz",
+    "quelle_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
    },
    {
     "ebene": "Woche",
-    "zeitraum": "Lipper-Woche bis 02.12. und KW 49 (30.11.–04.12.)",
-    "kernsatz": "Geldmarktfonds erhielten 115 Mrd. USD, Aktienfonds 17 Mrd. USD; Indizes kaum verändert.",
+    "zeitraum": "Lipper-Woche bis 09.12. und KW 50 (07.–11.12.)",
+    "kernsatz": "US-Aktienfonds verloren 20,9 Mrd. USD, der S&P 500 3,2 %; die Fed erhöhte.",
     "punkte": [
-     "Aktienfonds weltweit: +17,14 Mrd. (Vw. −22,73)",
-     "Europa-Aktienfonds: +11,65 Mrd. (Vw. +6,43)",
-     "Geldmarktfonds: +115,37 Mrd. (Vw. −49,42)",
-     "S&P 500 Woche: ±0,0 %; Nasdaq +0,2 %",
-     "Bitcoin-ETFs: −1,80 Mrd. (Vw. −1,64)",
-     "VIX: 23,81 → 21,67"
+     "Fed: +0,25 auf 4,00–4,25 %",
+     "S&P 500 Woche: −3,2 % (Vw. ±0,0)",
+     "US-Aktienfonds: −20,92 Mrd. (Vw. +0,69)",
+     "Europa-Aktienfonds: +10,44 Mrd. (23. Woche)",
+     "Geldmarktfonds: +33,56 Mrd. (Vw. +115,37)",
+     "VIX 10.12.: 26,23 (03.12.: 18,46)"
     ],
     "hinweise": [
-     "Einzelwoche, noch kein Trend",
-     "Krypto-Anteil am Vermögen prüfen"
+     "Anleihe-Laufzeit vor Notenbankwoche prüfen",
+     "Einzelwoche, noch kein Trend"
     ],
-    "quelle": "LSEG Lipper via Reuters; AP; crypto.news; Yahoo Finance",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
+    "quelle": "LSEG Lipper via Reuters; AP; FRED; Greenleaf Trust",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/"
    },
    {
     "ebene": "Monat",
     "zeitraum": "November 2026 (letzter vollständiger Monat)",
-    "kernsatz": "US-ETFs erhielten im November rund 204 Mrd. USD, Krypto-ETFs verloren 8 Mrd. USD.",
+    "kernsatz": "US-ETFs erhielten rund 204 Mrd. USD; Gold-ETFs weltweit verloren erstmals seit Juli.",
     "punkte": [
      "US-ETFs gesamt: ca. +204 Mrd. USD",
      "US-Aktien-ETFs: +179,5 Mrd. (Okt. +140,0)",
      "US-Anleihe-ETFs: +34,6 Mrd. (Okt. +73,5)",
+     "Gold-ETFs weltweit: −1,6 Mrd. (WGC)",
      "Krypto-ETFs USA: −8,0 Mrd. (Okt. −2,3)",
-     "Indien: +1,54 Lakh Crore INR (Rekord)",
-     "Southbound: +11,7 Mrd. HKD (Okt. −28,0)"
+     "Indien: +1,54 Lakh Crore INR (Rekord)"
     ],
     "hinweise": [
      "Regionale Streuung im ETF-Depot prüfen",
      "US-Anleihe-ETFs: zusätzlich EUR/USD-Risiko"
     ],
-    "quelle": "State Street Flash Flows; TD Securities via InvestmentNews; NSDL; Wind",
+    "quelle": "State Street Flash Flows; World Gold Council; TD Securities; NSDL",
     "quelle_url": "https://www.ssga.com/library-content/pdfs/etf/us/monthly-flash-flows.pdf"
    },
    {
     "ebene": "Jahr",
-    "zeitraum": "2026 bis 04.12.",
-    "kernsatz": "Der S&P 500 liegt 6,6 % über dem Jahresbeginn, Mag7 machen 33,7 % des Index aus.",
+    "zeitraum": "2026 bis 11.12.",
+    "kernsatz": "Der S&P 500 liegt noch 3,2 % über dem Jahresbeginn, nach +6,6 % eine Woche zuvor.",
     "punkte": [
-     "S&P 500 seit Jahresbeginn: +6,6 %",
-     "Nasdaq seit Jahresbeginn: +4,1 %",
-     "Russell 2000: +11,7 %",
+     "S&P 500 seit Jahresbeginn: +3,2 % (Vw. +6,6)",
+     "Nasdaq: +1,5 %, Dow: +1,9 %",
+     "Russell 2000: +6,6 %",
      "Mag7: 33,7 % des S&P 500",
      "US-ETFs 2026: +1,96 Bio. USD",
-     "US-Anleihe-ETFs 2026: +577 Mrd. USD"
+     "Gold-ETFs weltweit 2026: ca. +40 Mrd."
     ],
     "hinweise": [
      "US-Tech-Anteil im ETF-Depot prüfen",
      "Welt-ETFs enthalten viel Mag7"
     ],
-    "quelle": "AP via La Nación; State Street; Motley Fool",
-    "quelle_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+    "quelle": "AP via La Nación; State Street; World Gold Council; Motley Fool",
+    "quelle_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
    },
    {
     "ebene": "Ausblick",
     "zeitraum": "heute bis 12 Monate",
     "kernsatz": "Termine und veröffentlichte Prognosen Dritter.",
     "punkte": [
-     "09.12.: Fed-Entscheid (+0,25 erwartet)",
-     "10.12.: SNB-Entscheid",
      "15.12.: ANT-Lock-up (303 Mio. Aktien)",
      "17.12.: EZB und Bank of England",
-     "18.12.: Bank of Japan",
-     "21.12.: ANT im Nasdaq-100"
+     "18.12.: Bank of Japan (+0,25 erwartet)",
+     "21.12.: ANT im Nasdaq-100",
+     "23.12.: US-PCE November",
+     "Ende 2027: Fed-Median 4,50–4,75 %"
     ],
     "hinweise": [
      "Kurzfristig benötigtes Geld absichern",
      "Indexaufnahmen bewegen Kurse kurzfristig"
     ],
-    "quelle": "CME FedWatch via Real Estate News; Morningstar; Nasdaq via 24/7 Wall St.",
-    "quelle_url": "https://www.realestatenews.com/2026/12/04/fed-rate-hike-still-in-play-despite-disappointing-jobs-data"
+    "quelle": "Reuters via Devdiscourse; Newsquawk; Greenleaf Trust",
+    "quelle_url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
    }
   ],
   "ueberblick": [
    {
     "ebene": "Tag",
     "was": "S&P 500",
-    "wert": "7.297,07 Punkte (−1,47 %)",
-    "vergleich": "Woche ±0,0 %; 27.11.: 7.297,49",
-    "quelle": "Yahoo Finance; AP, 04.12.2026",
-    "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    "wert": "7.066,17 Punkte (+0,28 %)",
+    "vergleich": "Vortag −2,9 %; Woche −3,2 %; 04.12.: 7.297,07",
+    "quelle": "AP via La Nación, 11.12.2026",
+    "quelle_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
    },
    {
     "ebene": "Tag",
     "was": "Nasdaq / Dow",
-    "wert": "−2,37 % / −0,77 %",
-    "vergleich": "Woche +0,2 % / ±0,0 %",
-    "quelle": "Yahoo Finance; AP, 04.12.2026",
-    "quelle_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+    "wert": "+1,09 % / −0,31 %",
+    "vergleich": "Woche −2,5 % / −3,5 %",
+    "quelle": "AP via La Nación; TechFlow, 11.12.2026",
+    "quelle_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
    },
    {
     "ebene": "Tag",
     "was": "VIX",
-    "wert": "21,67 (+17,4 %)",
-    "vergleich": "03.12.: 18,46 (FRED); 27.11.: 23,81",
-    "quelle": "Yahoo Finance; FRED",
-    "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    "wert": "26,23 (10.12., FRED); 11.12. mittags ca. 23,4 (−11 %)",
+    "vergleich": "03.12.: 18,46; 04.12.: 21,67 (FRED)",
+    "quelle": "FRED; TheStreet",
+    "quelle_url": "https://fred.stlouisfed.org/series/VIXCLS"
    },
    {
     "ebene": "Tag",
-    "was": "US-Rendite 10 Jahre",
-    "wert": "5,02 % (−5 Bp.)",
-    "vergleich": "03.12.: 5,08 % (FRED); 27.11.: 4,94 %",
-    "quelle": "Yahoo Finance; FRED",
-    "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    "was": "US-Rendite 10 / 2 Jahre",
+    "wert": "4,93 % / 4,78 % (10.12., FRED)",
+    "vergleich": "03.12.: 5,08 % / 4,86 %; 11.12. mittags 4,90 % / 4,72 % (TheStreet)",
+    "quelle": "FRED; TheStreet",
+    "quelle_url": "https://fred.stlouisfed.org/series/DGS10"
    },
    {
     "ebene": "Tag",
-    "was": "US-Arbeitsmarkt November",
-    "wert": "−6.000 Stellen; Quote 4,0 %",
-    "vergleich": "Konsens +90.000; Oktober revidiert +144.000 (vorher 165.000)",
-    "quelle": "Yahoo Finance; Kiplinger, 04.12.2026",
-    "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    "was": "US-Inflation November (10.12.)",
+    "wert": "3,7 % (Kern 2,9 %)",
+    "vergleich": "Monat −0,1 % (Kern +0,2 %); September 3,7 % / 2,6 %",
+    "quelle": "BLS via StockAnalysis, 10.12.2026",
+    "quelle_url": "https://stockanalysis.com/news/cpi-inflation-november-2026/"
    },
    {
     "ebene": "Tag",
     "was": "Gold / Brent",
-    "wert": "3.783,30 USD (+0,33 %) / 91,63 USD (−1,41 %)",
-    "vergleich": "Gold 27.11.: 3.668,50 (Futures); Brent 27.11.: 95,44",
-    "quelle": "Yahoo Finance; Straits Daily Brief",
-    "quelle_url": "https://straits.live/briefs/2026-12-06"
+    "wert": "3.722,20 USD (+0,1 %) / 84,87 USD (−5,9 %, mittags)",
+    "vergleich": "Gold Woche −1,1 %; Brent 04.12.: 91,63",
+    "quelle": "Finviz; Reuters via Virginia Business",
+    "quelle_url": "https://virginiabusiness.com/oil-falls-after-us-house-vote-iran-war-netanyahu-ouster/"
    },
    {
     "ebene": "Tag",
     "was": "Anthropic (ANT)",
-    "wert": "Schluss 126,00 USD (+4,1 %)",
-    "vergleich": "Ausgabepreis 83 USD (+51,8 %); Vortag 121,04",
-    "quelle": "Kiplinger; Investing.com-Kursleiste",
-    "quelle_url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+    "wert": "Schluss 121,64 USD (+4,68 %)",
+    "vergleich": "Ausgabepreis 83 USD (+46,6 %); Vortag 116,20",
+    "quelle": "AAII, 11.12.2026",
+    "quelle_url": "https://www.aaii.com/investingideas/article/578355-why-anthropic-pbc8217s-ant-stock-is-down-569"
    },
    {
     "ebene": "Tag",
     "was": "DAX / Euro Stoxx 50 / Nikkei",
-    "wert": "+0,40 % / −0,31 % / −2,70 %",
-    "vergleich": "DAX 25.917,05, Woche knapp +2 %; Nikkei 59.944,73",
-    "quelle": "dpa-AFX via cash.ch; ad-hoc-news",
-    "quelle_url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
+    "wert": "−1,40 % / −0,11 % / −3,76 %",
+    "vergleich": "DAX 25.246, Woche ca. −2,5 %; Nikkei 57.564,61",
+    "quelle": "Trading Economics; investingLive; IBTimes",
+    "quelle_url": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines"
    },
    {
     "ebene": "Woche",
     "was": "Aktienfonds global",
-    "wert": "+17,14 Mrd. USD",
-    "vergleich": "Vorwoche −22,73; Ø 16 Wochen +13,91 (eigene Rechnung); Vorjahreswoche nicht erhoben",
-    "quelle": "LSEG Lipper via Reuters, 04.12.2026",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
+    "wert": "−7,31 Mrd. USD",
+    "vergleich": "Vorwoche +17,14; Ø 17 Wochen +12,66 (eigene Rechnung); Vorjahreswoche nicht erhoben",
+    "quelle": "LSEG Lipper via Reuters, Woche bis 09.12.",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/"
    },
    {
     "ebene": "Woche",
     "was": "davon USA / Europa",
-    "wert": "+0,69 / +11,65 Mrd. USD",
-    "vergleich": "Vorwoche −30,57 / +6,43",
-    "quelle": "LSEG Lipper via Reuters, 04.12.2026",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
+    "wert": "−20,92 / +10,44 Mrd. USD",
+    "vergleich": "Vorwoche +0,69 / +11,65",
+    "quelle": "LSEG Lipper via Reuters",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/"
    },
    {
     "ebene": "Woche",
     "was": "Geldmarktfonds (Lipper)",
-    "wert": "+115,37 Mrd. USD",
-    "vergleich": "Vorwoche −49,42; erster Zufluss seit 4 Wochen",
-    "quelle": "LSEG Lipper via Reuters, 04.12.2026",
-    "quelle_url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
+    "wert": "+33,56 Mrd. USD",
+    "vergleich": "Vorwoche +115,37",
+    "quelle": "LSEG Lipper via Reuters",
+    "quelle_url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/"
    },
    {
     "ebene": "Woche",
     "was": "US-Geldmarktfonds (ICI)",
-    "wert": "+96,74 Mrd. USD; Bestand 8,076 Bio.",
-    "vergleich": "24.11.: 7,979 Bio. USD",
-    "quelle": "ICI, 03.12.2026",
+    "wert": "+15,18 Mrd. USD; Bestand 8,091 Bio. (Rekord)",
+    "vergleich": "Vorwert +96,74 Mrd.; 02.12.: 8,076 Bio.",
+    "quelle": "ICI, 10.12.2026",
     "quelle_url": "https://www.ici.org/research/stats/mmf"
    },
    {
     "ebene": "Woche",
-    "was": "Bitcoin-ETFs USA (30.11.–04.12.)",
-    "wert": "−1,80 Mrd. USD",
-    "vergleich": "Vorwoche −1,64; November −6,2 Mrd. (Rekord)",
-    "quelle": "crypto.news; The Block",
-    "quelle_url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/"
+    "was": "Bitcoin-ETFs USA (07.–09.12.)",
+    "wert": "+0,81 Mrd. USD (3 Tage)",
+    "vergleich": "Vorwoche −1,80 Mrd.; 10./11.12. nicht erhoben",
+    "quelle": "The Block; Crypto Briefing",
+    "quelle_url": "https://cryptobriefing.com/bitcoin-etfs-three-day-inflows-810-million/"
    },
    {
     "ebene": "Woche",
     "was": "Japan: Ausländer in Aktien",
-    "wert": "−468,4 Mrd. JPY (Woche bis 28.11.)",
-    "vergleich": "Vorwoche −570,7 (laut Quelle)",
-    "quelle": "Finanzministerium Japan via Newsquawk",
-    "quelle_url": "https://www.newsquawk.com/headlines/japanese-stock-investment-by-foreigners-nov28--4684b-prev--5707b"
+    "wert": "−260,8 Mrd. JPY (Woche bis 05.12.)",
+    "vergleich": "Vorwoche −467,0 (revidiert)",
+    "quelle": "Finanzministerium Japan via Trading Economics",
+    "quelle_url": "https://tradingeconomics.com/japan/foreign-stock-investment"
+   },
+   {
+    "ebene": "Woche",
+    "was": "Fed-Entscheid 09.12.",
+    "wert": "+0,25 auf 4,00–4,25 % (einstimmig)",
+    "vergleich": "vorher 3,75–4,00 %; Median Ende 2027: 4,50–4,75 %",
+    "quelle": "Greenleaf Trust, 09.12.2026",
+    "quelle_url": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/"
    },
    {
     "ebene": "Monat",
@@ -1946,12 +2161,20 @@
     "quelle_url": "https://cranedata.com/archives/news/2026/11"
    },
    {
+    "ebene": "Monat",
+    "was": "Gold-ETFs weltweit (WGC)",
+    "wert": "−1,6 Mrd. USD (Nov.)",
+    "vergleich": "vorher 4 Zuflussmonate; Nordamerika −1,1, Europa −0,71",
+    "quelle": "World Gold Council, 08.12.2026",
+    "quelle_url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+   },
+   {
     "ebene": "Jahr",
     "was": "S&P 500 / Nasdaq seit Jahresbeginn",
-    "wert": "+6,6 % / +4,1 %",
-    "vergleich": "Dow +5,6 %; Russell 2000 +11,7 %",
-    "quelle": "AP via La Nación, 04.12.2026",
-    "quelle_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+    "wert": "+3,2 % / +1,5 % (bis 11.12.)",
+    "vergleich": "Dow +1,9 %; Russell 2000 +6,6 %; Vorwoche S&P 500 +6,6 %",
+    "quelle": "AP via La Nación, 11.12.2026",
+    "quelle_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
    },
    {
     "ebene": "Jahr",
@@ -2005,33 +2228,33 @@
   "ausblick": [
    {
     "nr": 1,
-    "zeitraum": "Diese Woche (KW 50)",
-    "termine": "Di. 08.12.: RBA; Mi. 09.12.: Fed-Entscheid (+0,25 zu 94,6 % eingepreist), Bank of Canada, Frist Nvidia-10-Q; Do. 10.12.: SNB; Fr. 11.12.: Nasdaq-100-Neuzusammensetzung (Liste), Lipper-Daten",
-    "einschaetzung": "Erhöht die Fed wie eingepreist, hängt die Reaktion von Anleihen und Dollar vor allem vom Ausblick für 2027 ab; der schwache Arbeitsmarkt (−6.000) spricht laut Analysten für mehr Vorsicht. Reicht Nvidia den 10-Q bis 09.12. ein, entfällt ein Unsicherheitsfaktor; verzögert er sich weiter, betrifft das fast alle Welt- und Tech-ETFs."
+    "zeitraum": "Diese Woche (KW 51)",
+    "termine": "Mo./Di. 14./15.12.: G20 in Florida (Treffen Trump–Xi erwartet); Di. 15.12.: ANT-Lock-up (bis 303 Mio. Aktien); Do. 17.12.: EZB, Bank of England, Senatsanhörung Lutnick zu Nvidia-Exporten; Fr. 18.12.: Bank of Japan, Lipper-Daten; Micron- und Oracle-Zahlen, US-Einzelhandel und Erzeugerpreise (Termine nicht erhoben)",
+    "einschaetzung": "Erhöhen EZB, BoE und BoJ wie erwartet, steigen die Zinsen in allen großen Währungsräumen gleichzeitig; ein schwacher Yen (ca. 161 je USD) kann laut Reuters erneute Interventionen auslösen. Werden mehr ANT-Aktien handelbar, steigt das mögliche Angebot eine Woche vor der Indexaufnahme."
    },
    {
     "nr": 2,
-    "zeitraum": "Nächste Woche (KW 51)",
-    "termine": "Di. 15.12.: ANT-Lock-up (bis 303 Mio. Aktien); Do. 17.12.: EZB und Bank of England; Fr. 18.12.: Bank of Japan; BofA-Fondsmanager-Umfrage Dezember (Termin nicht erhoben)",
-    "einschaetzung": "Werden mehr ANT-Aktien handelbar, steigt das mögliche Angebot kurz vor der Indexaufnahme. Erhöht die BoJ, kann das Yen-Carry-Trades auflösen und Aktienmärkte weltweit belasten."
+    "zeitraum": "Nächste Woche (KW 52)",
+    "termine": "Mo. 21.12.: ANT im Nasdaq-100 (Indexfonds-Käufe ca. 12,7 Mrd. USD laut J.P. Morgan); Mi. 23.12.: US-PCE November; Weihnachtsfeiertage: verkürzter Handel",
+    "einschaetzung": "Indexaufnahmen lösen Pflichtkäufe von Nasdaq-100-ETFs aus. Liegt die PCE-Inflation über den Fed-Projektionen (2026: 3,7 %), stützt das die zwei signalisierten Erhöhungen 2027."
    },
    {
     "nr": 3,
     "zeitraum": "Nächste 4 Wochen",
-    "termine": "21.12.: ANT im Nasdaq-100 (Indexfonds-Käufe ca. 12,7 Mrd. USD laut J.P. Morgan); US-PCE November 23.12.; FOMC-Protokoll 30.12.; 05.01.2027: zweiter ANT-Lock-up (303 Mio. Aktien)",
-    "einschaetzung": "Indexaufnahmen lösen Pflichtkäufe von Nasdaq-100-ETFs aus; gleichzeitig enden Haltefristen. Steigt die Kerninflation weiter, bleibt die Erwartung weiterer Fed-Erhöhungen 2027 hoch."
+    "termine": "30.12.: FOMC-Protokoll; 05.01.2027: zweiter ANT-Lock-up (303 Mio. Aktien); Anfang Januar: US-Arbeitsmarkt Dezember, WGC Gold-ETF-Daten; US-TIC Oktober (Termin nicht erhoben)",
+    "einschaetzung": "Das Protokoll zeigt, wie breit die Unterstützung für weitere Erhöhungen ist. Bleibt der Arbeitsmarkt schwach (November −6.000), steigt der Druck auf die Fed, den Zinspfad zu überprüfen."
    },
    {
     "nr": 4,
     "zeitraum": "3 Monate",
-    "termine": "GENIUS-Act-Regeln der OCC (18.01.2027); dritter ANT-Lock-up 19.01.2027 (353 Mio. Aktien); Lagarde-Abschied (07.02.2027); 13F-Meldungen Q4 (Mitte Februar); Nvidia-Zahlen (ca. 24.02.2027); US-Zollvorschläge Section 301",
-    "einschaetzung": "Die 13F-Daten zeigen, ob institutionelle Anleger im November-Ausverkauf KI-Aktien abgebaut oder zugekauft haben. Werden die Zollvorschläge umgesetzt, betrifft das Exporteure in EU, Japan und China."
+    "termine": "GENIUS-Act-Regeln der OCC (18.01.2027); dritter ANT-Lock-up 19.01.2027 (353 Mio. Aktien); Fed-Sitzung Ende Januar (Termin nicht erhoben); Lagarde-Abschied (07.02.2027); 13F-Meldungen Q4 (Mitte Februar); Nvidia-Zahlen (ca. 24.02.2027); Nscale-Finanzierung (Q1 2027)",
+    "einschaetzung": "Die 13F-Daten zeigen, ob institutionelle Anleger im Dezember-Ausverkauf KI-Aktien abgebaut haben. Kommt die Nscale-Finanzierung nicht zustande, rückt die Finanzierung von KI-Rechenzentren stärker in den Fokus."
    },
    {
     "nr": 5,
     "zeitraum": "12 Monate",
-    "termine": "IWF: Weltwachstum 3,4 % in 2027; MUFG: EUR/USD 1,18 bis Q3 2027; KI-Investitionen ca. 1,14 Bio. USD (Goldman); Fed-Futures: ca. 65 Bp. Erhöhungen bis Ende 2027 (Atrani, 28.11.); OpenAI-Börsengang möglich (ohne Termin)",
-    "einschaetzung": "Basisfall laut diesen Prognosen: Zinsen erreichen den Höhepunkt, der Dollar gibt nach, Kapital verteilt sich stärker auf Europa und Schwellenländer. Gegenszenario: gekürzte KI-Investitionen (OpenAI unter Plan), steigende Energiepreise durch die Hormus-Krise oder weitere Zinserhöhungen."
+    "termine": "Fed-Median: 4,50–4,75 % Ende 2027, danach Senkungen (2028: 4,00–4,25 %); Fed: US-Wachstum 2027 2,5 %, PCE-Inflation 2,4 %; IWF: Weltwachstum 3,4 % in 2027; MUFG: EUR/USD 1,18 bis Q3 2027; KI-Investitionen ca. 1,14 Bio. USD (Goldman); OpenAI-Börsengang möglich (ohne Termin)",
+    "einschaetzung": "Basisfall laut Fed: zwei weitere Erhöhungen, dann Senkungen ab 2028. Gegenszenario: gekürzte KI-Investitionen (Nscale, OpenAI unter Plan) oder erneut steigende Energiepreise bei Scheitern einer Waffenruhe im Iran-Krieg."
    }
   ],
   "anthropic": [
@@ -2077,24 +2300,40 @@
    },
    {
     "kennzahl": "Schlusskurs ANT (letzter Handelstag)",
-    "wert": "126,00 USD (Fr. 04.12.2026), +4,1 % zum Vortag",
-    "vergleich": "+51,8 % zum Ausgabepreis 83 USD; +29,7 % zum ersten Schluss 97,17 USD; +37,1 % zum Schluss der Vorwoche 91,88 USD (eigene Rechnung)",
-    "quelle": "Kiplinger (+4,1 %); Investing.com-Kursleiste (126,00 USD), 04.12.2026",
-    "quelle_url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today",
+    "wert": "121,64 USD (Fr. 11.12.2026), +4,68 % zum Vortag (116,20 USD)",
+    "vergleich": "+46,6 % zum Ausgabepreis 83 USD; +25,2 % zum ersten Schluss 97,17 USD; −3,5 % zum Schluss der Vorwoche 126,00 USD (eigene Rechnung)",
+    "quelle": "AAII (Kursdaten 11.12., 16:00 Uhr CST); Finviz-Kursleiste (+4,68 %)",
+    "quelle_url": "https://www.aaii.com/investingideas/article/578355-why-anthropic-pbc8217s-ant-stock-is-down-569",
     "status": "beobachtet"
    },
    {
-    "kennzahl": "Handelswoche ANT 30.11.–04.12.",
-    "wert": "Schlusskurse 106,45 (30.11., +15,9 %) / 01.12. nicht erhoben / 111,78 (02.12.) / 121,04 (03.12., +8,3 %, Rekord) / 126,00 USD (04.12., +4,1 %)",
-    "vergleich": "Vorwoche: 24.11. Schluss 81,91 (unter 83 USD), Tief 73,85 (25.11.); Hoch 03.12.: 123,20 USD; Volumen 30.11.: 377,5 Mio., 03.12.: 177,7 Mio. Aktien",
-    "quelle": "Mitrade; 24/7 Wall St.; Kiplinger, 01.–04.12.2026",
-    "quelle_url": "https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/",
+    "kennzahl": "Handelswoche ANT 07.–11.12.",
+    "wert": "07.12.: −6,8 % (10:55 Uhr ET; Schluss nicht erhoben) / 08.–09.12.: nicht erhoben / 10.12.: Schluss 116,20 USD (mittags +0,7 % bei 119,30, S&P 500 −2,9 %) / 11.12.: 121,64 USD (+4,68 %)",
+    "vergleich": "Vorwoche 30.11.–04.12.: 106,45 / 111,78 / 121,04 (Rekord) / 126,00 USD; Woche: −3,5 % (eigene Rechnung)",
+    "quelle": "Motley Fool 07.12.; Ventureburn 10.12.; AAII 12.12.2026",
+    "quelle_url": "https://fool.com/investing/2026/12/07/why-anthropic-stock-was-down-today",
+    "status": "beobachtet"
+   },
+   {
+    "kennzahl": "Rechenzentrum Nscale (Monarch, West Virginia)",
+    "wert": "Nscale fährt Bau ab 09.12. schrittweise herunter, bis die Projektfinanzierung steht (erwartet Q1 2027)",
+    "vergleich": "Anthropic-Zusage 45 Mrd. USD über 6 Jahre; Fertigstellung laut Bloomberg mind. 30 Mrd. USD; Anthropic kann bei Verspätung aus dem Vertrag aussteigen",
+    "quelle": "StockAnalysis; TechCrunch, 10.12.2026",
+    "quelle_url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
+    "status": "beobachtet"
+   },
+   {
+    "kennzahl": "Amodei-Aussage (07.12.)",
+    "wert": "CEO Dario Amodei forderte erneut eine KI-Pause, diesmal unter Einbeziehung Chinas; ANT 07.12. vormittags −6,8 %",
+    "vergleich": "zuvor 7 Handelstage in Folge gestiegen; zugleich KI-Ausverkauf nach Nvidia-10-Q-Verzögerung",
+    "quelle": "Motley Fool, 07.12.2026",
+    "quelle_url": "https://fool.com/investing/2026/12/07/why-anthropic-stock-was-down-today",
     "status": "beobachtet"
    },
    {
     "kennzahl": "Lock-up und Indexaufnahme",
-    "wert": "bis zu 303 Mio. Aktien ab 15.12.2026; weitere 303 Mio. ab 05.01.2027 und 353 Mio. ab 19.01.2027 handelbar",
-    "vergleich": "Nasdaq-100-Aufnahme vor Handelsbeginn 21.12.2026 von Nasdaq bestätigt (Fast Entry, 03.12.); J.P. Morgan: Indexfonds kaufen ca. 12,7 Mrd. USD",
+    "wert": "bis zu 303 Mio. Aktien ab Di. 15.12.2026 (zum Ausgabepreis über 25 Mrd. USD); weitere 303 Mio. ab 05.01.2027 und 353 Mio. ab 19.01.2027 handelbar",
+    "vergleich": "Nasdaq-100-Aufnahme vor Handelsbeginn Mo. 21.12.2026 (Nasdaq, 03.12.; Newsquawk); J.P. Morgan: Indexfonds kaufen ca. 12,7 Mrd. USD; Herausnahme eines anderen Titels: nicht erhoben",
     "quelle": "24/7 Wall St.; Blockonomi, 04.12.2026",
     "quelle_url": "https://blockonomi.com/anthropic-ant-stock-rises-8-to-record-close-before-nasdaq-100-entry/",
     "status": "beobachtet"
@@ -2192,16 +2431,16 @@
    {
     "nr": 1,
     "thema": "Leitzinsen",
-    "stand": "Fed 3,75–4,00 %; 09.12.: +0,25 zu 94,6 %, +0,50 zu 5,4 % eingepreist (CME, 04.12.); EZB 2,50 %; BoE 4,00 %",
-    "vergleich": "Vorwoche: Halte-Wahrscheinlichkeit 1,6 %; US-Stellen Nov. −6.000 (Konsens +90.000)",
-    "naechster_termin": "Fed 09.12.; SNB 10.12.; EZB und BoE 17.12.; BoJ 18.12.",
-    "quelle": "CME FedWatch via Real Estate News 04.12.; Morningstar",
-    "quelle_url": "https://www.realestatenews.com/2026/12/04/fed-rate-hike-still-in-play-despite-disappointing-jobs-data"
+    "stand": "Fed 4,00–4,25 % (09.12.: +0,25); SNB 0,00 % (10.12. unverändert); EZB 2,50 %; BoE 4,00 %; BoJ 1,25 %",
+    "vergleich": "Fed vorher 3,75–4,00 %; Fed-Median Ende 2027: 4,50–4,75 %; US-Inflation Nov. 3,7 % (Kern 2,9 %)",
+    "naechster_termin": "EZB und BoE 17.12. (Erhöhung erwartet); BoJ 18.12. (+0,25 erwartet); Fed Ende Januar 2027",
+    "quelle": "Greenleaf Trust; investingLive; Reuters via Devdiscourse",
+    "quelle_url": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/"
    },
    {
     "nr": 2,
     "thema": "Digitaler Euro",
-    "stand": "Trilog am 18.11. ohne gemeldete Einigung; neuere Meldung nicht gefunden (Stand 07.12.)",
+    "stand": "Trilog am 18.11. ohne gemeldete Einigung; neuere Meldung nicht gefunden (Stand 14.12.)",
     "vergleich": "Ziel: Gesetz bis Ende 2026",
     "naechster_termin": "nächster Trilog-Termin nicht erhoben",
     "quelle": "Report K.6",
@@ -2210,8 +2449,8 @@
    {
     "nr": 3,
     "thema": "Dollar und Stablecoins",
-    "stand": "Breiter Dollar (FRED) 123,99 (27.11.); Yen 159,28 je USD (23.11., FRED); Stablecoins: neuer Wert nicht erhoben",
-    "vergleich": "Breiter Dollar 20.11.: 123,60; Dollar-Anteil Reserven Q2: 56,7 % (Q1: 57,2 %)",
+    "stand": "Breiter Dollar (FRED) 124,59 (04.12.); Yen 160,55 je USD (04.12., FRED), ca. 161 am 11.12. (TheStreet); Stablecoins: neuer Wert nicht erhoben",
+    "vergleich": "Breiter Dollar 27.11.: 123,99; Yen 23.11.: 159,28; Dollar-Anteil Reserven Q2: 56,7 % (Q1: 57,2 %)",
     "naechster_termin": "IWF COFER Q3 (Termin nicht erhoben)",
     "quelle": "FRED; IWF COFER",
     "quelle_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
@@ -2219,16 +2458,16 @@
    {
     "nr": 4,
     "thema": "KI-Rennen Mag7 und Capex",
-    "stand": "OpenAI: Jahresumsatz-Rate ca. 50 Mrd. USD Ende Nov., ca. 20 % unter internem Ziel (WSJ); Nvidia 10-Q verschoben, Aktie 04.12. −7,81 %; Hyperscaler-Capex ca. 730 Mrd. USD (2026)",
-    "vergleich": "Ende Q3: knapp 50 Mrd. (OpenAI-Finanzchefin); 2027 Capex ca. 1,14 Bio. (Goldman-Prognose)",
-    "naechster_termin": "Nvidia-10-Q bis 09.12.; Nvidia-Zahlen ca. 24.02.2027",
-    "quelle": "StockAnalysis nach WSJ; Hardware Busters; Report L.1",
-    "quelle_url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
+    "stand": "Nvidia: 10-Q am 09.12. eingereicht, Kontrollen unwirksam; Nscale pausiert Anthropic-Rechenzentrum (Finanzierung fehlt); Broadcom 11.12. +8,7 % nach höherer KI-Prognose 2027",
+    "vergleich": "OpenAI-Umsatzrate ca. 50 Mrd. USD (ca. 20 % unter Ziel, WSJ); Hyperscaler-Capex 2026 ca. 730 Mrd., 2027 ca. 1,14 Bio. (Goldman)",
+    "naechster_termin": "Lutnick-Anhörung zu Nvidia-Exporten 17.12.; Micron/Oracle-Zahlen (Termine nicht erhoben); Nvidia-Zahlen ca. 24.02.2027",
+    "quelle": "Unite.AI; StockAnalysis; TechFlow",
+    "quelle_url": "https://www.unite.ai/nvidia-files-delayed-10-q-with-reporting-controls-still-ineffective/"
    },
    {
     "nr": 5,
     "thema": "Konzentration im S&P 500",
-    "stand": "Mag7-Gewicht 33,7 % (Nov. 2026; Apple 7,3, Nvidia 6,9, Microsoft 5,9 %)",
+    "stand": "Mag7-Gewicht 33,7 % (Nov. 2026; neuere Zahl nicht gefunden)",
     "vergleich": "12.11.: 33,2 %; Ende 2021: 24,0 %",
     "naechster_termin": "13F-Meldungen Q4 Mitte Februar 2027",
     "quelle": "Motley Fool nach Stock Analysis",
@@ -2237,25 +2476,25 @@
    {
     "nr": 6,
     "thema": "Liquidität in Krisen",
-    "stand": "VIX 18,46 (03.12., FRED), 21,67 (04.12.); Hochzins-Aufschlag 3,48 %-Punkte (03.12.); Geldmarktfonds +115,37 Mrd. USD (Lipper bis 02.12.); Blackstone BCRED begrenzt Rückgaben auf 5 %",
-    "vergleich": "VIX 27.11.: 23,81; Aufschlag 26.11.: 3,77; Geldmarkt Vorwoche −49,42",
-    "naechster_termin": "Fed 09.12.; Lipper Fr. 11.12.",
-    "quelle": "FRED; LSEG Lipper; Reuters via WTVB",
+    "stand": "VIX 26,23 (10.12., FRED); Hochzins-Aufschlag 3,76 %-Punkte (10.12.); Geldmarktfonds +33,56 Mrd. USD (Lipper bis 09.12.); ICI-Bestand 8,091 Bio. (Rekord); Alceon friert Rückgaben ein",
+    "vergleich": "VIX 03.12.: 18,46; Aufschlag 03.12.: 3,48; Geldmarkt Vorwoche +115,37",
+    "naechster_termin": "Notenbanken 17./18.12.; Lipper Fr. 18.12.",
+    "quelle": "FRED; LSEG Lipper; ICI",
     "quelle_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
    },
    {
     "nr": 7,
     "thema": "Gold und Notenbanken",
-    "stand": "Gold 3.783,30 USD (04.12., +0,33 %); Gold-Fonds +0,26 Mrd. USD (Lipper bis 02.12.); US-Gold-ETFs Nov. −1,5 Mrd. (State Street); Notenbanken Q3: 321 t",
-    "vergleich": "27.11.: 3.668,50 USD (Futures); Gold-Fonds Vorwoche −2,07 Mrd.",
-    "naechster_termin": "WGC Gold-ETF-Daten November (Termin nicht erhoben)",
-    "quelle": "Yahoo Finance; LSEG Lipper; State Street",
-    "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    "stand": "Gold-Futures 3.722,20 USD (11.12., +0,1 %); Gold-ETFs weltweit Nov. −1,6 Mrd. USD (WGC); Gold-Fonds +0,76 Mrd. (Lipper bis 09.12.); Notenbanken Q3: 321 t",
+    "vergleich": "Gold Woche −1,1 %; Gold-ETFs: vorher 4 Zuflussmonate, seit Jahresbeginn ca. +40 Mrd.; Gold-Fonds Vorwoche +0,26",
+    "naechster_termin": "WGC Gold-ETF-Daten Dezember (Anfang Januar, Termin nicht erhoben)",
+    "quelle": "Finviz; World Gold Council; LSEG Lipper",
+    "quelle_url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
    },
    {
     "nr": 8,
     "thema": "Vermögenskonzentration",
-    "stand": "Family Offices: 60 % planen Umschichtungen (UBS 2026); Fed 3,75–4,00 %, 10J-Rendite 5,02 % (04.12.)",
+    "stand": "Family Offices: 60 % planen Umschichtungen (UBS 2026); Fed 4,00–4,25 %, 10J-Rendite 4,93 % (10.12., FRED)",
     "vergleich": "Vorjahr 35 %; historisch: 10 reichste Männer 700 Mrd. → 1,5 Bio. USD (03/2020–11/2021, Oxfam)",
     "naechster_termin": "UBS Global Family Office Report Frühjahr 2027",
     "quelle": "Report D.1a/D.1b; Oxfam America",
@@ -2387,25 +2626,25 @@
     "nr": 11,
     "segment": "Gold-ETFs Europa",
     "gruppe": "Gold und Krypto",
-    "mrd_usd": 1.8,
-    "zeitraum": "Oktober 2026",
-    "vergleich": "November: WGC-Daten nicht gefunden (Stand 07.12.)",
-    "notiz": "bleibt bis zur WGC-Veröffentlichung",
+    "mrd_usd": -0.709,
+    "zeitraum": "November 2026",
+    "vergleich": "Oktober +1,8; Vorjahresmonat nicht erhoben",
+    "notiz": "Ende von 4 Zuflussmonaten; Frankreich Abflüsse, Deutschland 5. Zuflussmonat",
     "quelle": "World Gold Council",
-    "quelle_url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11",
-    "stand": "05.11.2026"
+    "quelle_url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+    "stand": "08.12.2026"
    },
    {
     "nr": 12,
     "segment": "Gold-ETFs Asien",
     "gruppe": "Gold und Krypto",
-    "mrd_usd": 1.3,
-    "zeitraum": "Oktober 2026",
-    "vergleich": "November: WGC-Daten nicht gefunden (Stand 07.12.)",
-    "notiz": "bleibt bis zur WGC-Veröffentlichung",
+    "mrd_usd": -0.006,
+    "zeitraum": "November 2026",
+    "vergleich": "Oktober +1,3; Vorjahresmonat nicht erhoben",
+    "notiz": "ca. −5,7 Mio.; Indien ca. +1,0 Mrd., China ca. −0,98 Mrd.",
     "quelle": "World Gold Council",
-    "quelle_url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11",
-    "stand": "05.11.2026"
+    "quelle_url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+    "stand": "08.12.2026"
    },
    {
     "nr": 13,
@@ -2414,7 +2653,7 @@
     "mrd_usd": -1.5,
     "zeitraum": "November 2026",
     "vergleich": "Oktober −0,7 (WGC/State Street); Vorjahresmonat nicht erhoben",
-    "notiz": "GLD −0,99 Mrd. (TD)",
+    "notiz": "GLD −0,99 Mrd. (TD); WGC Nordamerika −1,1 Mrd. (1. Monatshälfte +1,2, 2. Hälfte ca. −2,4)",
     "quelle": "State Street Flash Flows; TD Securities",
     "quelle_url": "https://www.ssga.com/library-content/pdfs/etf/us/monthly-flash-flows.pdf",
     "stand": "Dez. 2026"
@@ -2430,6 +2669,18 @@
     "quelle": "TD Securities via InvestmentNews",
     "quelle_url": "https://www.investmentnews.com/etfs/us-etf-inflows-hit-202bn-for-second-straight-month-as-equity-demand-holds/269272",
     "stand": "02.12.2026"
+   },
+   {
+    "nr": 15,
+    "segment": "Gold-ETFs weltweit",
+    "gruppe": "Gold und Krypto",
+    "mrd_usd": -1.6,
+    "zeitraum": "November 2026",
+    "vergleich": "vorher 4 Zuflussmonate; seit Jahresbeginn ca. +40 Mrd. (+225 t); Vorjahresmonat nicht erhoben",
+    "notiz": "Bestand 4.254 t (−21 t); Vermögen 502 Mrd. USD (−7 %); übrige Regionen +0,26 Mrd.",
+    "quelle": "World Gold Council",
+    "quelle_url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+    "stand": "08.12.2026"
    }
   ],
   "pruefpunkte": [
@@ -2437,7 +2688,7 @@
     "nr": 1,
     "bereich": "Schützen",
     "pruefpunkt": "Konzentration im eigenen Depot nachrechnen",
-    "aktueller_bezug": "Magnificent 7 = 33,7 % des S&P 500 (Nov. 2026; 12.11.: 33,2 %; Ende 2021: 24,0 %); 04.12.: Nvidia −7,81 %, Nasdaq −2,37 %",
+    "aktueller_bezug": "Magnificent 7 = 33,7 % des S&P 500 (Nov. 2026; Ende 2021: 24,0 %); Woche bis 11.12.: S&P 500 −3,2 %, Nikkei 11.12. −3,76 %",
     "pruefrage": "Welcher Anteil meines Vermögens hängt an wenigen US-Tech-Werten, auch über Welt- und USA-ETFs, und wäre ein Rückgang dieses Teils tragbar?",
     "quelle": "Report „Unverbindliche Hinweise für Privatanleger“",
     "quelle_url": "https://claude.ai/artifact/KQYhQM9CRmVV3jh1EpawQL"
@@ -2446,7 +2697,7 @@
     "nr": 2,
     "bereich": "Anlegen",
     "pruefpunkt": "Einzelwochen nicht nachlaufen",
-    "aktueller_bezug": "Aktienfonds weltweit +17,14 Mrd. USD (bis 02.12.) nach −22,73; Geldmarkt +115,37 nach −49,42",
+    "aktueller_bezug": "Aktienfonds weltweit −7,31 Mrd. USD (bis 09.12.) nach +17,14; USA −20,92 nach +0,69; Europa 23. Zuflusswoche",
     "pruefrage": "Ist ein Zufluss über drei bis vier Wochen bestätigt, bevor ich ihn als Trend werte?",
     "quelle": "Report „Unverbindliche Hinweise für Privatanleger“",
     "quelle_url": "https://claude.ai/artifact/KQYhQM9CRmVV3jh1EpawQL"
@@ -2455,7 +2706,7 @@
     "nr": 3,
     "bereich": "Anlegen",
     "pruefpunkt": "Gutes Unternehmen ist nicht gleich günstige Bewertung",
-    "aktueller_bezug": "Anthropic: 81,91 USD (24.11.) → 126,00 USD (04.12.); OpenAI-Umsatzrate ca. 50 Mrd. USD, ca. 20 % unter Plan (WSJ)",
+    "aktueller_bezug": "Anthropic: 126,00 USD (04.12.) → 121,64 USD (11.12.); Nscale pausiert Anthropic-Rechenzentrum mangels Finanzierung",
     "pruefrage": "Trenne ich die Frage „Wie gut läuft das Geschäft?“ von „Was ist im Preis schon enthalten?“",
     "quelle": "Report „Unverbindliche Hinweise für Privatanleger“",
     "quelle_url": "https://claude.ai/artifact/KQYhQM9CRmVV3jh1EpawQL"
@@ -2464,7 +2715,7 @@
     "nr": 4,
     "bereich": "Schützen",
     "pruefpunkt": "Rückgaberegeln vor dem Kauf lesen",
-    "aktueller_bezug": "Blackstone BCRED (74,5 Mrd. USD): 9 % wollten zurückgeben, 5 % Grenze, 3. Quartal in Folge; Cliffwater begrenzt das 4. Quartal in Folge",
+    "aktueller_bezug": "Alceon (Australien) setzt Rückgaben bis März aus; Blackstone BCRED zahlt höchstens 5 % (9 % gewünscht); Principal: 401(k)-Konten seit 03.12. nicht erreichbar",
     "pruefrage": "Liegt Geld, das ich kurzfristig brauche, in Produkten mit Rückgabegrenzen?",
     "quelle": "Report „Unverbindliche Hinweise für Privatanleger“",
     "quelle_url": "https://claude.ai/artifact/KQYhQM9CRmVV3jh1EpawQL"
@@ -2473,7 +2724,7 @@
     "nr": 5,
     "bereich": "Schützen",
     "pruefpunkt": "Einlagensicherung kennen",
-    "aktueller_bezug": "EU: 100.000 EUR je Person und Bank gesetzlich gesichert; USA: United Fidelity Bank (5,9 Mrd. USD) nach faulen Mehrfamilienhaus-Krediten geschlossen; Ghana: Abhebungen nach Cyberangriff begrenzt",
+    "aktueller_bezug": "EU: 100.000 EUR je Person und Bank gesetzlich gesichert; USA: United Fidelity Bank (5,9 Mrd. USD) am 27.11. geschlossen; Standard Chartered setzte Online-Banking nach Cyberangriffen zeitweise aus",
     "pruefrage": "Liegen größere Guthaben bei einer einzigen Bank oder bei einer Bank außerhalb der EU-Sicherung?",
     "quelle": "Report „Unverbindliche Hinweise für Privatanleger“",
     "quelle_url": "https://claude.ai/artifact/KQYhQM9CRmVV3jh1EpawQL"
@@ -2482,7 +2733,7 @@
     "nr": 6,
     "bereich": "Schützen",
     "pruefpunkt": "Hebel verstehen",
-    "aktueller_bezug": "Krypto 03.12.: 1,45 Mrd. USD Long-Positionen zwangsaufgelöst; Bitcoin unter 50.000 USD; VIX 18,46 (03.12.) → 21,67 (04.12.)",
+    "aktueller_bezug": "Krypto 05.12.: 2,20 Mrd. USD Liquidationen in 24 Std. (CoinGlass), Bitcoin bis 41.400 USD; VIX 26,23 (10.12.)",
     "pruefrage": "Halte ich gehebelte ETFs oder Zertifikate, die Verluste in beide Richtungen verstärken?",
     "quelle": "Report „Unverbindliche Hinweise für Privatanleger“",
     "quelle_url": "https://claude.ai/artifact/KQYhQM9CRmVV3jh1EpawQL"
@@ -2491,7 +2742,7 @@
     "nr": 7,
     "bereich": "Schützen",
     "pruefpunkt": "Währung mitdenken",
-    "aktueller_bezug": "EUR/USD-Risiko bei US-Werten (auch ANT); breiter Dollar 123,99 (27.11., FRED); Yen 159,28 je USD (23.11., FRED)",
+    "aktueller_bezug": "EUR/USD-Risiko bei US-Werten (auch ANT); breiter Dollar 124,59 (04.12., FRED); Yen ca. 161 je USD (11.12.), BoJ 18.12.",
     "pruefrage": "Welcher Anteil meines Depots läuft in US-Dollar, und wie wirkt ein schwächerer Dollar in Euro gerechnet?",
     "quelle": "Report „Unverbindliche Hinweise für Privatanleger“",
     "quelle_url": "https://claude.ai/artifact/KQYhQM9CRmVV3jh1EpawQL"
@@ -2500,7 +2751,7 @@
     "nr": 8,
     "bereich": "Anlegen",
     "pruefpunkt": "Laufzeit bei Anleihen beachten",
-    "aktueller_bezug": "US-Rendite 10 Jahre 5,08 % (03.12., FRED), 5,02 % (04.12.); 2 Jahre 4,86 % (03.12., FRED); Fed-Entscheid 09.12.",
+    "aktueller_bezug": "US-Rendite 10 Jahre 4,93 % (10.12., FRED; 03.12.: 5,08 %); 2 Jahre 4,78 %; Fed 4,00–4,25 %, 2 Erhöhungen 2027 signalisiert",
     "pruefrage": "Passt die Laufzeit meiner Anleihe-ETFs zu meinem Anlagehorizont? Kürzere Laufzeiten und Geldmarkt schwanken weniger.",
     "quelle": "Report „Unverbindliche Hinweise für Privatanleger“",
     "quelle_url": "https://claude.ai/artifact/KQYhQM9CRmVV3jh1EpawQL"
@@ -2526,314 +2777,303 @@
   ],
   "ereignisse": [
    {
-    "datum": "03.–04.12.2026",
-    "titel": "OpenAI unter Umsatzziel: KI-Ausverkauf",
-    "status": "bestätigt",
+    "datum": "09.–11.12.2026",
+    "titel": "Fed erhöht, Inflation hoch: US-Aktien −3,2 % in der Woche",
+    "status": "Daten",
     "punkte": [
-     "WSJ: Umsatzrate ca. 50 Mrd. USD Ende Nov.",
-     "ca. 20 % unter internem Q4-Ziel",
-     "kaum Wachstum seit Ende Q3",
-     "Finanzierungsrunde: 20 Mrd. USD (Ziel gesenkt)",
-     "Bewertung der Runde: 1,25 Bio. USD",
-     "Rechenzentrums-Zusagen: ca. 750 Mrd. USD"
+     "Fed 09.12.: +0,25 auf 4,00–4,25 %",
+     "Einstimmig; 2 weitere Erhöhungen 2027 signalisiert",
+     "US-Inflation Nov.: 3,7 % (Kern 2,9 %)",
+     "10.12.: S&P 500 −2,9 %, Dow −3,1 %",
+     "S&P 500 ca. 9,9 % unter Rekordhoch (10.12.)",
+     "OpenAI-Umsatzrate ca. 50 Mrd. USD, unter Plan"
     ],
     "wer": [
-     "OpenAI: nicht börsennotiert",
-     "SoftBank: großer Investor (Anteil in Quelle nicht genannt)",
-     "Microsoft-Anteil: in Quelle nicht genannt",
-     "Großkunden: Oracle, Nvidia (laut Quelle)",
-     "Big Three: nicht anwendbar (privates Unternehmen)"
+     "Fed: Vorsitzender Kevin Warsh",
+     "Treiber laut AP/Reuters: Zinsausblick, KI-Finanzierung",
+     "Big Three: nicht anwendbar (Notenbank, Index)"
     ],
     "markt": [
-     "Nasdaq 04.12.: −2,37 %",
-     "Halbleiter-Index SOX: −6,4 %",
-     "Oracle: −9,5 %; CoreWeave: −12,2 %",
-     "SoftBank Tokio: ca. −7 % (AP)",
-     "Nikkei: −2,70 %; Kospi: ca. −5 % (AP)"
+     "S&P 500 Woche: −3,2 % (7.066,17)",
+     "Nasdaq Woche: −2,5 %; Dow −3,5 %",
+     "VIX 10.12.: 26,23 (03.12.: 18,46, FRED)",
+     "US-Rendite 10J 10.12.: 4,93 % (03.12.: 5,08 %)"
     ],
     "quellen": [
      {
-      "name": "StockAnalysis nach WSJ, 04.12.2026",
-      "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
+      "name": "Greenleaf Trust, 09.12.2026",
+      "url": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/"
      },
      {
-      "name": "Kiplinger, 04.12.2026",
-      "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+      "name": "AP via Times Free Press, 10.12.2026",
+      "url": "https://www.timesfreepress.com/news/2026/dec/10/the-sp-500-sinks-2-9-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/"
      },
      {
-      "name": "AP via Anchorage Daily News, 04.12.2026",
-      "url": "https://www.adn.com/business-economy/2026/12/04/nvidia-other-ai-stocks-drag-down-wall-street-even-as-most-stocks-rise/"
-     },
-     {
-      "name": "TradingKey, 04.12.2026",
-      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262335824-nasdaq-falls-as-nvidia-drops-on-possible-10-q-delay-tradingkey"
+      "name": "StockAnalysis (CPI), 10.12.2026",
+      "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/"
      }
     ],
     "nr": 1
    },
    {
-    "datum": "12.11.–04.12.2026",
-    "titel": "Nvidia: 10-Q verschoben, Kontrollschwächen",
+    "datum": "09.–17.12.2026",
+    "titel": "Nvidia: 10-Q eingereicht, Kontrollen weiter unwirksam",
     "status": "bestätigt",
     "punkte": [
-     "01.12.: Befragung House-Ausschüsse",
-     "03.12.: Huang vor Senats-Bankenausschuss",
-     "03.12.: Kontrollbewertung 2026 nicht mehr verlässlich",
-     "04.12.: Fristverlängerung bis 09.12. (12b-25)",
-     "Untersuchung: Beziehungen, Exportkontrollen",
-     "Laut Nvidia keine falschen Abschlüsse"
+     "10-Q am 09.12. eingereicht (Quartal bis 25.10.)",
+     "Offenlegungskontrollen laut CEO/CFO nicht wirksam",
+     "Prüfung von Taiwan-Lieferungen kontrollierter Chips",
+     "Strafen „möglich und potenziell wesentlich“",
+     "Ermittlungen: SEC, Justiz- und Handelsministerium",
+     "17.12.: Senatsanhörung Lutnick zu Chipexporten"
     ],
     "wer": [
-     "Vanguard: 9,36 % (31.12.2025)",
-     "BlackRock: 8,04 % (31.10.2026)",
-     "State Street: 4,18 % (31.10.2026)",
-     "Big Three zusammen: ca. 21,6 % (Stichtage gemischt)",
-     "Abschlussprüfer: PwC",
+     "Nvidia (NVDA), börsennotiert",
+     "Vanguard 9,36 %, BlackRock 8,04 %, State Street 4,18 %",
+     "Big Three: ca. 21,6 % (Stichtage gemischt)",
      "Big Three = überwiegend passive Indexfonds, gehalten für Anleger (auch ETF-Sparer)"
     ],
     "markt": [
-     "NVDA 04.12.: −7,81 % (138,81 USD)",
-     "nachbörslich weiter gefallen (Betrag nicht erhoben)",
-     "AMD ca. −8 %, Broadcom fast −8 %",
-     "Betrifft fast jeden Welt-, USA- und Tech-ETF"
+     "NVDA 10.12.: ca. −5 % (mittags, Ventureburn)",
+     "NVDA 11.12.: +1,6 % (TechFlow)",
+     "Schadensschätzung: von Nvidia nicht beziffert"
     ],
     "quellen": [
      {
-      "name": "Hardware Busters, Dez. 2026",
-      "url": "https://hwbusters.com/news/nvidia-delays-its-10-q-and-says-its-financial-controls-failed-over-the-huang-probe/"
+      "name": "Unite.AI, Dez. 2026",
+      "url": "https://www.unite.ai/nvidia-files-delayed-10-q-with-reporting-controls-still-ineffective/"
      },
      {
-      "name": "Yahoo Finance, 04.12.2026",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      "name": "Ventureburn, 10.12.2026",
+      "url": "https://ventureburn.com/stock-market-sell-off-wipes-1-trillion-nvidia-slides-anthropic/"
      },
      {
-      "name": "Trendlyne (Big Three)",
-      "url": "https://us.trendlyne.com/us/equity/ownership/1554267/NVDA/latest/nvidia-corp/"
+      "name": "Reuters via Devdiscourse, 11.12.2026",
+      "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
      }
     ],
     "nr": 2
    },
    {
-    "datum": "02.–05.12.2026",
-    "titel": "KI findet Kryptografie-Schwächen: Bitcoin unter 50.000",
+    "datum": "09.–10.12.2026",
+    "titel": "Nscale stoppt Bau des Anthropic-Rechenzentrums",
     "status": "bestätigt",
     "punkte": [
-     "Anthropic und OpenAI meldeten Funde an US-Behörden",
-     "NSA 02.12.: Umstellung beschleunigen",
-     "NSA/CISA/ONCD: keine unmittelbare breite Bedrohung",
-     "NIST 03.12.: Standards bleiben gültig",
-     "Betroffene Verfahren: nicht genannt",
-     "Hinweis: Claude ist ein Anthropic-Produkt"
+     "Monarch-Campus West Virginia: Bau schrittweise pausiert",
+     "Grund: Projektfinanzierung fehlt noch",
+     "Finanzierung erwartet im 1. Quartal 2027",
+     "Anthropic-Zusage: 45 Mrd. USD über 6 Jahre",
+     "Nscale sagt Anyscale-Kauf (1,65 Mrd.) ab",
+     "Nscale-Börsengang auf 2027 verschoben"
     ],
     "wer": [
-     "Gemeinsame Erklärung: Amazon, Anthropic, Apple, Cloudflare",
-     "… Google, Meta, Microsoft, OpenAI, Oracle",
-     "Anthropic-Großaktionäre: Amazon ca. 11 %, Google ca. 10 %",
-     "Coinbase Big Three: 19,4 % (S&P Global, 04.12.)",
-     "Big Three = überwiegend passive Indexfonds, gehalten für Anleger (auch ETF-Sparer)"
+     "Nscale: nicht börsennotiert (privat)",
+     "Investor u. a. Nvidia (Anteil nicht erhoben)",
+     "Verhandlungen über Nvidia-Garantien für Brückenkredit",
+     "Kunde: Anthropic (ANT), Großaktionäre Amazon, Alphabet",
+     "Big Three: bei Nscale nicht anwendbar (privat)"
     ],
     "markt": [
-     "Bitcoin 04.12.: unter 50.000 USD, erstmals seit 14.02.2024",
-     "Long-Liquidationen 03.12.: ca. 1,45 Mrd. USD",
-     "Coinbase 03.12.: −9,9 % (Trefis)",
-     "Palo Alto +14,2 %, CrowdStrike +13,5 %, F5 +18,1 % (03.12.)",
-     "Spot-Bitcoin-ETFs Woche: −1,80 Mrd. USD"
+     "ANT 10.12.: Schluss 116,20 USD; 11.12.: 121,64 (+4,68 %)",
+     "Nikkei 11.12.: −3,76 % (KI-Finanzierungssorgen)",
+     "Kursreaktion Nscale: nicht anwendbar"
     ],
     "quellen": [
      {
-      "name": "PostQuantum.com, 05.12.2026",
-      "url": "https://postquantum.com/post-quantum/anthropic-openai-cryptography-weaknesses/"
+      "name": "StockAnalysis, 10.12.2026",
+      "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
      },
      {
-      "name": "Yahoo Finance, 04.12.2026",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-50k-first-213205600.html"
-     },
-     {
-      "name": "Trefis, 04.12.2026",
-      "url": "https://www.trefis.com/stock/spy/articles/631275/sp-500-movers-winners-biib-ffiv-panw-losers-dxcm-hrl-coin/2026-12-04"
-     },
-     {
-      "name": "Simply Wall St (Coinbase)",
-      "url": "https://simplywall.st/stocks/us/diversified-financials/nasdaq-coin/coinbase-global/ownership"
+      "name": "TechCrunch, 10.12.2026",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
      }
     ],
     "nr": 3
    },
    {
-    "datum": "30.11.–04.12.2026",
-    "titel": "Anthropic: Rekordhoch, Nasdaq-100-Aufnahme",
+    "datum": "10.–11.12.2026",
+    "titel": "Israel: Eisenkot löst Netanjahu ab, Ölpreis fällt",
     "status": "bestätigt",
     "punkte": [
-     "30.11.: +15,9 % auf 106,45 USD",
-     "03.12.: Rekordschluss 121,04 USD",
-     "04.12.: 126,00 USD (+4,1 %)",
-     "Nasdaq-100 ab 21.12. (Fast Entry)",
-     "Lock-ups: 15.12., 05.01., 19.01.",
-     "Hinweis: Claude ist ein Anthropic-Produkt"
+     "10.12.: Gadi Eisenkot neuer Ministerpräsident",
+     "Minderheitsregierung, vom Parlament bestätigt",
+     "US-Repräsentantenhaus: Resolution gegen Iran-Krieg",
+     "Brent 11.12.: 84,87 USD (−5,9 %, 13:25 MEZ)",
+     "WTI: 77,29 USD (−5,6 %); tiefster seit August",
+     "Woche: Brent und WTI je ca. −7 %"
     ],
     "wer": [
-     "Amazon: knapp 11 % (Forbes, nach Börsengang)",
-     "Google: knapp 10 % (Forbes, nach Börsengang)",
-     "Gründer: 50,1 % der Stimmen",
-     "Big Three: 13F-Daten erst ab Februar 2027",
-     "Indexfonds-Käufe: ca. 12,7 Mrd. USD (J.P. Morgan)"
+     "Akteure: Regierung Israel, US-Kongress",
+     "Ölproduzenten: u. a. Staatskonzerne Golfstaaten",
+     "Big Three: nicht anwendbar (Staaten)"
     ],
     "markt": [
-     "ANT Woche: +37,1 % (eigene Rechnung)",
-     "Volumen 03.12.: 177,7 Mio. Aktien",
-     "Über 200 Produkte, über 800 Mrd. USD folgen dem Nasdaq-100",
-     "u. a. Invesco QQQ"
+     "US-Energiesektor 11.12.: −4,2 % (mittags, TheStreet)",
+     "WTI-Futures Woche: −8 % (Finviz)",
+     "Normale Hormus-Durchfahrt laut Reuters nicht gesichert"
     ],
     "quellen": [
      {
-      "name": "24/7 Wall St., 04.12.2026",
-      "url": "https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/"
+      "name": "Reuters via Virginia Business, 11.12.2026",
+      "url": "https://virginiabusiness.com/oil-falls-after-us-house-vote-iran-war-netanyahu-ouster/"
      },
      {
-      "name": "Blockonomi, 04.12.2026",
-      "url": "https://blockonomi.com/anthropic-ant-stock-rises-8-to-record-close-before-nasdaq-100-entry/"
-     },
-     {
-      "name": "Kiplinger, 04.12.2026",
-      "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+      "name": "The National, 11.12.2026",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/11/oil-prices-slid-4-after-netanyahu-departs-as-israeli-pm/"
      }
     ],
     "nr": 4
    },
    {
-    "datum": "03.–04.12.2026",
-    "titel": "Private Credit: Blackstone und Cliffwater begrenzen Rückgaben",
-    "status": "bestätigt",
+    "datum": "seit Feb. 2026; neu 04.–07.12.2026",
+    "titel": "Straße von Hormus: sechs Tankerangriffe in vier Tagen",
+    "status": "Drohung",
     "punkte": [
-     "BCRED: 74,5 Mrd. USD Fondsvermögen",
-     "Rückgabewünsche ca. 9 % (Vorquartal 10 %)",
-     "ausgezahlt höchstens 5 %",
-     "3. Quartal in Folge begrenzt",
-     "Cliffwater: 4. Quartal in Folge begrenzt"
+     "04.–06.12.: 5 Tanker vor Fujairah, Dibba, Khor Fakkan",
+     "Nave Andromeda: 1 Seemann tot (Branchenberichte)",
+     "07.12.: Tanker in der Meerenge getroffen (UKMTO)",
+     "JMIC: Golf von Oman „erheblich“, Hormus „schwer“",
+     "US-geleitete Durchfahrten 03.–05.12.: 33 je Tag",
+     "Vorperiode 34 je Tag; früher ca. 85 (andere Zählung)"
     ],
     "wer": [
-     "Blackstone (BX), börsennotiert",
-     "Vanguard 8,71 % (2 Einheiten), BlackRock 6,54 %",
-     "State Street 4,19 %",
-     "Big Three: 19,4 % (eigene Rechnung, 04.12.)",
-     "Cliffwater: privat",
-     "Big Three = überwiegend passive Indexfonds, gehalten für Anleger (auch ETF-Sparer)"
+     "Angreifer laut Meldungen: Iran",
+     "US-Marine (CENTCOM): Blockade iranischer Häfen",
+     "Desh Viraat: indische Flagge; Nave Andromeda: Liberia",
+     "Big Three: nicht anwendbar (Staaten, Militär)"
     ],
     "markt": [
-     "BX Kursreaktion: nicht erhoben",
-     "Neugeld BCRED Dez. ohne Wiederanlage: unter 100 Mio. USD (Analysten)"
+     "Brent 11.12.: 84,87 USD (Vorwoche 91,63)",
+     "Versicherungsprämien: nicht erhoben"
     ],
     "quellen": [
      {
-      "name": "Reuters via WTVB, 04.12.2026",
-      "url": "https://wtvbam.com/2026/12/04/blackstones-74-5-billion-private-credit-fund-sees-fewer-withdrawal-requests/"
+      "name": "gCaptain, 07.12.2026",
+      "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/"
      },
      {
-      "name": "Bloomberg (Überschrift), 03.12.2026",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/cliffwater-caps-fund-for-fourth-straight-quarter-as-15-want-out"
-     },
-     {
-      "name": "Simply Wall St (Blackstone)",
-      "url": "https://simplywall.st/stocks/us/diversified-financials/nyse-bx/blackstone/ownership"
+      "name": "Insurance Journal, 09.12.2026",
+      "url": "https://insurancejournal.com/news/international/2026/12/09/895103.htm"
      }
     ],
     "nr": 5
    },
    {
-    "datum": "04.12.2026",
-    "titel": "US-Arbeitsmarkt: −6.000 Stellen im November",
-    "status": "Daten",
+    "datum": "03.–12.12.2026",
+    "titel": "Cyberwelle: Principal (401k), LG Energy, Transnet",
+    "status": "bestätigt",
     "punkte": [
-     "Stellen: −6.000 (Konsens +90.000)",
-     "Sept./Okt. zusammen −78.000 revidiert",
-     "Arbeitslosenquote: 4,0 % (erwartet 4,1 %)",
-     "Löhne: +0,2 % zum Vormonat (vorher +0,4 %)",
-     "Fed-Erhöhung 09.12.: 94,6 % eingepreist"
+     "Principal: Kundensysteme seit 03.12. offline",
+     "über 11 Mio. Planteilnehmer, 42.000 Pläne",
+     "LG Energy Solution: Produktion gestoppt, 7 von 15 Werken wieder aktiv",
+     "Transnet: alle 5 Containerterminals gestört (05./06.12.)",
+     "WHI Holdings (Japan): Börsengang abgesagt",
+     "Microsoft IIS: kritische Lücken, Notfall-Patch"
     ],
     "wer": [
-     "Quelle der Zahlen: US-Arbeitsministerium (BLS)",
-     "Big Three: nicht anwendbar (Statistik)"
+     "Principal Financial (PFG), börsennotiert",
+     "PFG: Vanguard 12,28 %, BlackRock 7,13 %, State Street 4,81 %",
+     "PFG Big Three: 24,2 % (eigene Rechnung, ohne Stichtag)",
+     "PFG: Nippon Life 8,26 %",
+     "Transnet: Staat Südafrika; WHI: Bain Capital",
+     "Microsoft Big Three: 21,4 % (30.09.2025)",
+     "Big Three = überwiegend passive Indexfonds, gehalten für Anleger (auch ETF-Sparer)"
     ],
     "markt": [
-     "US-Rendite 10 Jahre: 5,02 % (−5 Bp.)",
-     "S&P 500: −1,47 %"
+     "PFG 10.12.: −8,7 % (Trefis)",
+     "WMUR: ca. −9 % und −6 % (Datumsangaben abweichend)",
+     "US-Arbeitsministerium ermittelt",
+     "Kursreaktion LG Energy: nicht erhoben"
     ],
     "quellen": [
      {
-      "name": "Kiplinger, 04.12.2026",
-      "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+      "name": "WMUR/CNN, 12.12.2026",
+      "url": "https://wmur.com/article/principal-financial-outage-retirement-accounts-cyber-incident/74683880"
      },
      {
-      "name": "Yahoo Finance, 04.12.2026",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      "name": "Reuters via CNBC Africa, 07.12.2026",
+      "url": "https://www.cnbcafrica.com/2026/cyberattacks-hit-global-companies-from-factory-floors-to-ipo"
      },
      {
-      "name": "Real Estate News (CME FedWatch), 04.12.2026",
-      "url": "https://www.realestatenews.com/2026/12/04/fed-rate-hike-still-in-play-despite-disappointing-jobs-data"
+      "name": "This Week in Security, 13.12.2026",
+      "url": "https://this.weekinsecurity.com/this-week-in-security-december-13-2026-edition"
+     },
+     {
+      "name": "MarketScreener (PFG-Aktionäre)",
+      "url": "https://www.marketscreener.com/quote/stock/PRINCIPAL-FINANCIAL-GROUP-39051261/company-shareholders/"
      }
     ],
     "nr": 6
    },
    {
-    "datum": "seit Feb. 2026; neu 01.–06.12.2026",
-    "titel": "Straße von Hormus: weitere Tankerangriffe, Blockade",
-    "status": "Drohung",
+    "datum": "05.–09.12.2026",
+    "titel": "Bitcoin fällt auf 41.400 USD, ETFs drehen ins Plus",
+    "status": "bestätigt",
     "punkte": [
-     "01.12.: ADNOC-Schiff angegriffen (1 vermisst, 11 verletzt)",
-     "03.12.: IRGC meldet 3 Tanker getroffen",
-     "Reuters: IRGC-Angaben nicht überprüfbar",
-     "06.12.: Treffer vor Khor Fakkan (UKMTO)",
-     "USA: Tanker im Golf von Oman gestoppt",
-     "Durchfahrten 29.11.: 3 (vorher 85 je Tag)"
+     "05.12.: Tief ca. 41.400 USD (−13,8 %)",
+     "Tiefster Stand seit Januar 2024",
+     "Liquidationen 24 Std.: 2,20 Mrd. (CoinGlass)",
+     "anderer Datendienst: 3,91 Mrd. USD",
+     "Auslöser: Kryptografie-Sorgen, ETF-Abflüsse, Hebel",
+     "07.–09.12.: Bitcoin-ETFs +809 Mio. USD"
     ],
     "wer": [
-     "ADNOC: Staatskonzern Abu Dhabi",
-     "Angreifer laut Meldungen: Iran (IRGC)",
-     "US-Marine (CENTCOM): Seeblockade",
-     "Big Three: nicht anwendbar (Staaten, Militär)"
+     "Spot-ETFs: u. a. BlackRock IBIT, Fidelity FBTC",
+     "Coinbase (COIN) Big Three: 19,4 % (04.12.)",
+     "Strategy (MSTR): größter Firmenhalter",
+     "Big Three = überwiegend passive Indexfonds, gehalten für Anleger (auch ETF-Sparer)"
     ],
     "markt": [
-     "Brent: 91,63 USD (−1,41 %, Straits 06.12.)",
-     "AP 04.12.: Brent 90,82 USD (−2,3 %, intraday)",
-     "Ölmenge Woche bis 01.12.: 9 Mio. Barrel/Tag (53 % vor Krieg)",
-     "Versicherungsprämien: nicht erhoben"
+     "COIN 11.12.: −3,0 %; MSTR −6,5 % (TechFlow)",
+     "Bitcoin 09.12.: ca. 48.300 USD (The Block)"
     ],
     "quellen": [
      {
-      "name": "Straits Daily Brief, 06.12.2026",
-      "url": "https://straits.live/briefs/2026-12-06"
+      "name": "Political.org, 05.12.2026",
+      "url": "https://political.org/2026/12/05/bitcoin-falls-13-8-to-41399-lowest-level-since-january-2024-as-quantum-fears-and-liquidations-hit-crypto/"
      },
      {
-      "name": "Wisevoter, 04.12.2026",
-      "url": "https://wisevoter.com/world/2026/12/04/oil-falls-hormuz-attack-claims"
+      "name": "The Block, 09.12.2026",
+      "url": "https://theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"
      }
     ],
     "nr": 7
    },
    {
-    "datum": "30.11.–06.12.2026",
-    "titel": "Cyberangriffe: Woolworths, britische Behörde, Ghanas Banken",
+    "datum": "03.–09.12.2026",
+    "titel": "Private Credit: Alceon friert ein, Blackstone und Cliffwater begrenzen",
     "status": "bestätigt",
     "punkte": [
-     "Woolworths (Australien): Daten von 14 Mio. Menschen",
-     "UK-Sozialministerium (DWP): gehackt, KI-Werkzeuge",
-     "Ghana: Banken begrenzen Abhebungen",
-     "LifeStance (USA): 2,1 Mio. Datensätze",
-     "Japan: NHK Culture 1,2 Mio. Betroffene"
+     "Alceon (Australien): Rückgaben ab 09.12. ausgesetzt",
+     "Masterfonds ca. 970 Mio. AUD, bis März",
+     "BCRED: 74,5 Mrd. USD, Wünsche ca. 9 %",
+     "BCRED zahlt höchstens 5 %, 3. Quartal in Folge",
+     "Cliffwater: 4. Quartal in Folge begrenzt",
+     "ASIC schlägt strengere Regeln vor (13.12.)"
     ],
     "wer": [
-     "Woolworths Group: an der ASX notiert",
-     "Big Three Woolworths: nicht erhoben",
-     "Angreifer: nicht öffentlich benannt"
+     "Alceon, Cliffwater: privat",
+     "Blackstone (BX), börsennotiert",
+     "BX: Vanguard 8,71 %, BlackRock 6,54 %, State Street 4,19 %",
+     "BX Big Three: 19,4 % (04.12., eigene Rechnung)",
+     "Big Three = überwiegend passive Indexfonds, gehalten für Anleger (auch ETF-Sparer)"
     ],
     "markt": [
-     "Kursreaktion: nicht erhoben",
-     "Schaden: nicht erhoben"
+     "BX Kursreaktion: nicht erhoben",
+     "Australien: ca. 10 Mrd. AUD mit Rückgabegrenzen (unbestätigt)"
     ],
     "quellen": [
      {
-      "name": "This Week in Security, 06.12.2026 (Sekundärquelle)",
-      "url": "https://this.weekinsecurity.com/this-week-in-security-december-6-2026-edition"
+      "name": "Fixed Income News Australia, Dez. 2026",
+      "url": "https://www.fixedincomenews.com.au/alceon-freezes-withdrawals-from-property-credit-funds-as-liquidity-squeeze-spreads/"
+     },
+     {
+      "name": "Reuters via WTVB, 04.12.2026",
+      "url": "https://wtvbam.com/2026/12/04/blackstones-74-5-billion-private-credit-fund-sees-fewer-withdrawal-requests/"
+     },
+     {
+      "name": "Reuters via WNCY, 13.12.2026",
+      "url": "https://wncy.com/2026/12/13/australias-corporate-regulator-proposes-tougher-rules-for-private-credit-funds/"
      }
     ],
     "nr": 8
@@ -2846,7 +3086,8 @@
      "China: 20 %, bei Ende der Waffenruhe 40 %",
      "EU, Japan, Südkorea, Schweiz, Taiwan: 15 %",
      "Vorgestellt am 25.11.",
-     "S&P 500 fiel am 25.11. zeitweise −3,2 %"
+     "S&P 500 fiel am 25.11. zeitweise −3,2 %",
+     "G20 in Florida 14./15.12.: Treffen Trump–Xi erwartet"
     ],
     "wer": [
      "Urheber: US-Regierung (Section-301-Verfahren)",
@@ -2865,6 +3106,10 @@
      {
       "name": "CEO Economy, 29.11.2026",
       "url": "https://ceoeconomy.com/article/sp500-best-week-since-april-2025-november-still-down"
+     },
+     {
+      "name": "Reuters via Devdiscourse, 11.12.2026",
+      "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
      }
     ],
     "nr": 9
@@ -2885,7 +3130,7 @@
      "Einschätzung: Belgien v. a. Verwahrstelle Euroclear",
      "Belgien, Kanada: in dieser Meldung nicht genannt",
      "Stand: September 2026",
-     "Oktober-Daten: Veröffentlichung Mitte Dezember (Termin nicht erhoben)"
+     "Oktober-Daten: Veröffentlichung Mitte Dezember (Termin nicht erhoben; Stand 14.12. nicht gefunden)"
     ],
     "markt": [
      "Betrifft US-Anleihe-ETFs und Dollar",
@@ -2904,7 +3149,7 @@
    {
     "nr": 1,
     "firma": "Nvidia",
-    "ereignis": "12.11.: Huang-Rücktritt; 23.11.: Rückkehr; 04.12.: 10-Q verschoben, −7,81 %",
+    "ereignis": "12.11.: Huang-Rücktritt; 04.12.: 10-Q verschoben (−7,81 %); 09.12.: 10-Q eingereicht, Kontrollen unwirksam",
     "behauptung": "ca. 20 %",
     "geprueft": "ca. 21,6 %",
     "rechnung": "9,36+8,04+4,18 (Stichtage gemischt)",
@@ -2919,7 +3164,7 @@
    {
     "nr": 2,
     "firma": "Microsoft",
-    "ereignis": "12./13.11.: 365-Ausfall",
+    "ereignis": "09./10.12.: kritische IIS-Lücken, Notfall-Patch (vorher 12./13.11.: 365-Ausfall)",
     "behauptung": "21,3 %",
     "geprueft": "21,4 %",
     "rechnung": "9,4+8,0+4,0",
@@ -2933,36 +3178,6 @@
    },
    {
     "nr": 3,
-    "firma": "L3Harris",
-    "ereignis": "13.11.: FAA-Flugstopp",
-    "behauptung": "25,6 %",
-    "geprueft": "ca. 27 %",
-    "rechnung": "ca. 12+10,2+5 (Sekundärquelle)",
-    "status": "abweichend",
-    "stand": "30.06./30.09.2026",
-    "quelle": "whoistheownerof.com",
-    "quelle_url": "https://whoistheownerof.com/who-owns-l3harris-the-complete-ownership-2026/",
-    "behauptung_quelle": "Instagram @cashunate (Video, ca. 19.11.2026)",
-    "behauptung_pct": 25.6,
-    "geprueft_pct": 27.0
-   },
-   {
-    "nr": 4,
-    "firma": "HPE",
-    "ereignis": "13.11.: FAA-Flugstopp",
-    "behauptung": "27,3 %",
-    "geprueft": "ca. 27,8 %",
-    "rechnung": "369,5 Mio. von 1,33 Mrd. Aktien (eigene Rechnung)",
-    "status": "annähernd",
-    "stand": "13F Juni 2026",
-    "quelle": "Stockzoa, StockAnalysis",
-    "quelle_url": "https://stockzoa.com/ticker/hpe/",
-    "behauptung_quelle": "Instagram @cashunate (Video, ca. 19.11.2026)",
-    "behauptung_pct": 27.3,
-    "geprueft_pct": 27.8
-   },
-   {
-    "nr": 5,
     "firma": "Take-Two",
     "ereignis": "19.11.: GTA VI",
     "behauptung": "ca. 26,5 %",
@@ -2977,7 +3192,7 @@
     "geprueft_pct": 27.6
    },
    {
-    "nr": 6,
+    "nr": 4,
     "firma": "Allstate",
     "ereignis": "ab 23.11.: landesweiter IT-Ausfall",
     "behauptung": "–",
@@ -2992,7 +3207,7 @@
     "geprueft_pct": 27.2
    },
    {
-    "nr": 7,
+    "nr": 5,
     "firma": "Tesla",
     "ereignis": "23.–27.11.: Berichte über SpaceX-Fusion",
     "behauptung": "–",
@@ -3007,9 +3222,9 @@
     "geprueft_pct": 14.2
    },
    {
-    "nr": 8,
+    "nr": 6,
     "firma": "Blackstone",
-    "ereignis": "03./04.12.: BCRED begrenzt Rückgaben",
+    "ereignis": "03./04.12.: BCRED begrenzt Rückgaben; 09.12.: Alceon (AUS) friert ein",
     "behauptung": "–",
     "geprueft": "Vanguard 8,71 % (2 Einheiten) / BlackRock 6,54 % / State Street 4,19 %",
     "rechnung": "6,68+2,03+6,54+4,19 (eigene Rechnung)",
@@ -3022,9 +3237,9 @@
     "geprueft_pct": 19.4
    },
    {
-    "nr": 9,
+    "nr": 7,
     "firma": "Coinbase",
-    "ereignis": "03./04.12.: Bitcoin unter 50.000; Aktie 03.12. −9,9 %",
+    "ereignis": "03.–05.12.: Bitcoin bis 41.400 USD; COIN 11.12. −3,0 %",
     "behauptung": "–",
     "geprueft": "Vanguard 9,52 % (2 Einheiten) / BlackRock 6,26 % / State Street 3,64 %",
     "rechnung": "5,85+3,67+6,26+3,64 (eigene Rechnung)",
@@ -3037,7 +3252,7 @@
     "geprueft_pct": 19.4
    },
    {
-    "nr": 10,
+    "nr": 8,
     "firma": "First Citizens BancShares",
     "ereignis": "27.11.: übernimmt United Fidelity Bank",
     "behauptung": "–",
@@ -3050,6 +3265,21 @@
     "behauptung_quelle": "–",
     "behauptung_pct": null,
     "geprueft_pct": 24.7
+   },
+   {
+    "firma": "Principal Financial",
+    "ereignis": "ab 03.12.: Cyberangriff, Kundensysteme offline; 10.12.: −8,7 %",
+    "behauptung": "–",
+    "geprueft": "Vanguard 12,28 % (nur Vanguard Fiduciary Trust in Top 10) / BlackRock 7,13 % / State Street 4,81 %",
+    "rechnung": "12,28+7,13+4,81 = 24,22 (eigene Rechnung; weitere Vanguard-Einheiten nicht erhoben)",
+    "status": "annähernd",
+    "stand": "ohne Stichtag (MarketScreener, abgerufen 14.12.2026)",
+    "quelle": "MarketScreener",
+    "quelle_url": "https://www.marketscreener.com/quote/stock/PRINCIPAL-FINANCIAL-GROUP-39051261/company-shareholders/",
+    "behauptung_quelle": "–",
+    "behauptung_pct": null,
+    "geprueft_pct": 24.2,
+    "nr": 9
    }
   ],
   "top_bewegungen": [
@@ -3059,12 +3289,12 @@
     "richtung": "Index",
     "name": "S&P 500",
     "ticker": "SPX",
-    "veraenderung_pct": -1.47,
-    "grund": "7.297,07 Punkte; Woche ±0,0 %; seit Jahresbeginn +6,6 %",
+    "veraenderung_pct": 0.28,
+    "grund": "7.066,17 Punkte; Woche −3,2 %; seit Jahresbeginn +3,2 %; Vortag −2,9 %",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Yahoo Finance; AP via La Nación",
-    "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    "boersenschluss": "11.12.2026",
+    "quelle": "AP via La Nación; TechFlow",
+    "quelle_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
    },
    {
     "nr": 2,
@@ -3072,12 +3302,12 @@
     "richtung": "Index",
     "name": "Nasdaq Composite",
     "ticker": "IXIC",
-    "veraenderung_pct": -2.37,
-    "grund": "24.186,78 Punkte; Woche +0,2 %; KI-Ausverkauf nach OpenAI-Bericht",
+    "veraenderung_pct": 1.09,
+    "grund": "23.587,96 Punkte; Woche −2,5 %; seit Jahresbeginn +1,5 %",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Yahoo Finance; AP via La Nación",
-    "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    "boersenschluss": "11.12.2026",
+    "quelle": "AP via La Nación; TechFlow",
+    "quelle_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
    },
    {
     "nr": 3,
@@ -3085,12 +3315,12 @@
     "richtung": "Index",
     "name": "Dow Jones",
     "ticker": "DJI",
-    "veraenderung_pct": -0.77,
-    "grund": "50.760,79 Punkte; Woche ±0,0 %",
+    "veraenderung_pct": -0.31,
+    "grund": "48.993,88 Punkte; Woche −3,5 %; seit Jahresbeginn +1,9 %",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Yahoo Finance; AP via La Nación",
-    "quelle_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+    "boersenschluss": "11.12.2026",
+    "quelle": "AP via La Nación; TechFlow",
+    "quelle_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
    },
    {
     "nr": 4,
@@ -3098,12 +3328,12 @@
     "richtung": "Index",
     "name": "DAX",
     "ticker": "DAX",
-    "veraenderung_pct": 0.4,
-    "grund": "25.917,05 Punkte; Woche knapp +2 %",
+    "veraenderung_pct": -1.4,
+    "grund": "25.246 Punkte (Trading Economics; investingLive: −1,31 %); Woche ca. −2,5 %; Vortag −1,43 %",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "dpa-AFX via cash.ch",
-    "quelle_url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
+    "boersenschluss": "11.12.2026",
+    "quelle": "Trading Economics; investingLive",
+    "quelle_url": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines"
    },
    {
     "nr": 5,
@@ -3111,12 +3341,12 @@
     "richtung": "Index",
     "name": "Euro Stoxx 50",
     "ticker": "SX5E",
-    "veraenderung_pct": -0.31,
-    "grund": "6.201,54 Punkte (Newsquawk 17:50 Uhr: −0,21 %, 6.208)",
+    "veraenderung_pct": -0.11,
+    "grund": "Vortag −1,44 %; Woche mehr als −2 %; Schlussstand nicht erhoben",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "dpa-AFX via cash.ch; Newsquawk",
-    "quelle_url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
+    "boersenschluss": "11.12.2026",
+    "quelle": "investingLive",
+    "quelle_url": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines"
    },
    {
     "nr": 6,
@@ -3124,441 +3354,428 @@
     "richtung": "Index",
     "name": "Nikkei 225",
     "ticker": "N225",
-    "veraenderung_pct": -2.7,
-    "grund": "59.944,73 Punkte; Serie von 6 Gewinntagen beendet",
+    "veraenderung_pct": -3.76,
+    "grund": "57.564,61 Punkte (Vortag 59.814,04); Ausverkauf nach US-Minus und KI-Finanzierungssorgen",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "ad-hoc-news",
-    "quelle_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-2-70-lower-as-ai-shares-sell-off/70634183"
+    "boersenschluss": "11.12.2026",
+    "quelle": "IBTimes Australia",
+    "quelle_url": "https://www.ibtimes.com.au/japanese-shares-fall-ai-funding-rate-fears-1880273"
    },
    {
     "nr": 7,
     "markt": "S&P 500",
     "richtung": "Gewinner",
-    "name": "Fortinet",
-    "ticker": "FTNT",
-    "veraenderung_pct": 8.3,
-    "grund": "Cybersicherheit gefragt (Grund laut Quelle nicht genannt)",
+    "name": "Skydance",
+    "ticker": "SKYD",
+    "veraenderung_pct": 7.4,
+    "grund": "Grund nicht erhoben (Rangliste vom 10.12.; 11.12. nicht gefunden)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Unusual Whales",
-    "quelle_url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"
+    "boersenschluss": "10.12.2026",
+    "quelle": "Trefis",
+    "quelle_url": "https://www.trefis.com/stock/spy/articles/633954/sp-500-movers-winners-skyd-cprt-azo-losers-cien-uri-amat/2026-12-11"
    },
    {
     "nr": 8,
     "markt": "S&P 500",
     "richtung": "Gewinner",
-    "name": "Akamai",
-    "ticker": "AKAM",
-    "veraenderung_pct": 7.3,
-    "grund": "Grund nicht erhoben",
+    "name": "Copart",
+    "ticker": "CPRT",
+    "veraenderung_pct": 4.5,
+    "grund": "Grund nicht erhoben (Rangliste vom 10.12.; 11.12. nicht gefunden)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Unusual Whales",
-    "quelle_url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"
+    "boersenschluss": "10.12.2026",
+    "quelle": "Trefis",
+    "quelle_url": "https://www.trefis.com/stock/spy/articles/633954/sp-500-movers-winners-skyd-cprt-azo-losers-cien-uri-amat/2026-12-11"
    },
    {
     "nr": 9,
     "markt": "S&P 500",
     "richtung": "Gewinner",
-    "name": "Ulta Beauty",
-    "ticker": "ULTA",
-    "veraenderung_pct": 5.9,
-    "grund": "Zahlen über Erwartung, Prognose erhöht",
+    "name": "AutoZone",
+    "ticker": "AZO",
+    "veraenderung_pct": 2.6,
+    "grund": "Grund nicht erhoben (Rangliste vom 10.12.; 11.12. nicht gefunden)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Kiplinger; Unusual Whales",
-    "quelle_url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+    "boersenschluss": "10.12.2026",
+    "quelle": "Trefis",
+    "quelle_url": "https://www.trefis.com/stock/spy/articles/633954/sp-500-movers-winners-skyd-cprt-azo-losers-cien-uri-amat/2026-12-11"
    },
    {
     "nr": 10,
     "markt": "S&P 500",
     "richtung": "Gewinner",
-    "name": "Ford",
-    "ticker": "F",
-    "veraenderung_pct": 5.8,
-    "grund": "Grund nicht erhoben",
+    "name": "Bunge Global",
+    "ticker": "BG",
+    "veraenderung_pct": 2.4,
+    "grund": "Grund nicht erhoben (Rangliste vom 10.12.; 11.12. nicht gefunden)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Unusual Whales",
-    "quelle_url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"
+    "boersenschluss": "10.12.2026",
+    "quelle": "Trefis",
+    "quelle_url": "https://www.trefis.com/stock/spy/articles/633954/sp-500-movers-winners-skyd-cprt-azo-losers-cien-uri-amat/2026-12-11"
    },
    {
     "nr": 11,
     "markt": "S&P 500",
-    "richtung": "Verlierer",
-    "name": "Oracle",
-    "ticker": "ORCL",
-    "veraenderung_pct": -9.5,
-    "grund": "OpenAI-Bericht (OpenAI ist Großkunde)",
+    "richtung": "Gewinner",
+    "name": "Broadcom",
+    "ticker": "AVGO",
+    "veraenderung_pct": 2.0,
+    "grund": "Grund nicht erhoben (Rangliste vom 10.12.; 11.12. nicht gefunden)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Kiplinger",
-    "quelle_url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+    "boersenschluss": "10.12.2026",
+    "quelle": "Trefis",
+    "quelle_url": "https://www.trefis.com/stock/spy/articles/633954/sp-500-movers-winners-skyd-cprt-azo-losers-cien-uri-amat/2026-12-11"
    },
    {
     "nr": 12,
     "markt": "S&P 500",
     "richtung": "Verlierer",
-    "name": "Nvidia",
-    "ticker": "NVDA",
-    "veraenderung_pct": -7.81,
-    "grund": "10-Q-Bericht verschoben, Kontrollschwächen",
+    "name": "Ciena",
+    "ticker": "CIEN",
+    "veraenderung_pct": -11.6,
+    "grund": "Grund nicht erhoben (Rangliste vom 10.12.; 11.12. nicht gefunden)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Yahoo Finance; Kiplinger",
-    "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    "boersenschluss": "10.12.2026",
+    "quelle": "Trefis",
+    "quelle_url": "https://www.trefis.com/stock/spy/articles/633954/sp-500-movers-winners-skyd-cprt-azo-losers-cien-uri-amat/2026-12-11"
    },
    {
     "nr": 13,
     "markt": "S&P 500",
     "richtung": "Verlierer",
-    "name": "AMD",
-    "ticker": "AMD",
-    "veraenderung_pct": -8.0,
-    "grund": "KI-Ausverkauf; Schluss laut Quelle ca. −8 %",
+    "name": "United Rentals",
+    "ticker": "URI",
+    "veraenderung_pct": -10.2,
+    "grund": "Grund nicht erhoben (Rangliste vom 10.12.; 11.12. nicht gefunden)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "SiliconAngle",
-    "quelle_url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+    "boersenschluss": "10.12.2026",
+    "quelle": "Trefis",
+    "quelle_url": "https://www.trefis.com/stock/spy/articles/633954/sp-500-movers-winners-skyd-cprt-azo-losers-cien-uri-amat/2026-12-11"
    },
    {
     "nr": 14,
     "markt": "S&P 500",
     "richtung": "Verlierer",
-    "name": "Intel",
-    "ticker": "INTC",
-    "veraenderung_pct": -7.0,
-    "grund": "KI-Ausverkauf; Schluss laut Quelle ca. −7 %",
+    "name": "Applied Materials",
+    "ticker": "AMAT",
+    "veraenderung_pct": -8.9,
+    "grund": "Grund nicht erhoben (Rangliste vom 10.12.; 11.12. nicht gefunden)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "SiliconAngle",
-    "quelle_url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+    "boersenschluss": "10.12.2026",
+    "quelle": "Trefis",
+    "quelle_url": "https://www.trefis.com/stock/spy/articles/633954/sp-500-movers-winners-skyd-cprt-azo-losers-cien-uri-amat/2026-12-11"
    },
    {
     "nr": 15,
     "markt": "S&P 500",
     "richtung": "Verlierer",
-    "name": "Broadcom",
-    "ticker": "AVGO",
-    "veraenderung_pct": null,
-    "grund": "fast −8 % laut Quelle; genauer Schluss nicht erhoben",
+    "name": "Principal Financial",
+    "ticker": "PFG",
+    "veraenderung_pct": -8.7,
+    "grund": "Cyberangriff: Kundensysteme seit 03.12. offline (WMUR) (Rangliste vom 10.12.; 11.12. nicht gefunden)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "SiliconAngle",
-    "quelle_url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+    "boersenschluss": "10.12.2026",
+    "quelle": "Trefis",
+    "quelle_url": "https://www.trefis.com/stock/spy/articles/633954/sp-500-movers-winners-skyd-cprt-azo-losers-cien-uri-amat/2026-12-11"
    },
    {
     "nr": 16,
     "markt": "S&P 500",
-    "richtung": "nicht erhoben",
-    "name": "Vollständige Rangliste 04.12.",
-    "ticker": "–",
-    "veraenderung_pct": null,
-    "grund": "Auswahl laut Berichten; Trefis-Rangliste für 04.12. nicht gefunden",
+    "richtung": "Verlierer",
+    "name": "SanDisk",
+    "ticker": "SNDK",
+    "veraenderung_pct": -8.6,
+    "grund": "Grund nicht erhoben (Rangliste vom 10.12.; 11.12. nicht gefunden)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Trefis (03.12. vorhanden)",
-    "quelle_url": "https://www.trefis.com/stock/spy/articles/631275/sp-500-movers-winners-biib-ffiv-panw-losers-dxcm-hrl-coin/2026-12-04"
+    "boersenschluss": "10.12.2026",
+    "quelle": "Trefis",
+    "quelle_url": "https://www.trefis.com/stock/spy/articles/633954/sp-500-movers-winners-skyd-cprt-azo-losers-cien-uri-amat/2026-12-11"
    },
    {
     "nr": 17,
     "markt": "Nasdaq 100",
-    "richtung": "nicht erhoben",
-    "name": "Rangliste Nasdaq 100",
-    "ticker": "–",
-    "veraenderung_pct": null,
-    "grund": "nicht gefunden; Nasdaq-Werte CoreWeave −12,2 %, Nebius −11,5 % (Indexzugehörigkeit nicht geprüft)",
+    "richtung": "Gewinner",
+    "name": "Broadcom",
+    "ticker": "AVGO",
+    "veraenderung_pct": 8.7,
+    "grund": "hob Prognose für KI-Chip-Umsatz im Geschäftsjahr 2027 an",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Kiplinger",
-    "quelle_url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+    "boersenschluss": "11.12.2026",
+    "quelle": "TechFlow (Bitget-Daten)",
+    "quelle_url": "https://techflowpost.com/en-US/newsletter/149462/us-stocks-close-nasdaq-up-109-dow-down-31-broadcom-up-87"
    },
    {
     "nr": 18,
-    "markt": "DAX",
+    "markt": "Nasdaq 100",
     "richtung": "Gewinner",
-    "name": "Rheinmetall",
-    "ticker": "RHM",
-    "veraenderung_pct": 4.6,
-    "grund": "Bundeswehr-Auftrag Übungsmunition",
+    "name": "Micron",
+    "ticker": "MU",
+    "veraenderung_pct": 6.6,
+    "grund": "Grund nicht erhoben (Technologie-Erholung)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "dpa-AFX via cash.ch",
-    "quelle_url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
+    "boersenschluss": "11.12.2026",
+    "quelle": "TechFlow",
+    "quelle_url": "https://techflowpost.com/en-US/newsletter/149462/us-stocks-close-nasdaq-up-109-dow-down-31-broadcom-up-87"
    },
    {
     "nr": 19,
-    "markt": "DAX",
-    "richtung": "Verlierer",
-    "name": "Hochtief",
-    "ticker": "HOT",
-    "veraenderung_pct": -3.3,
+    "markt": "Nasdaq 100",
+    "richtung": "Gewinner",
+    "name": "Meta",
+    "ticker": "META",
+    "veraenderung_pct": 5.9,
     "grund": "Grund nicht erhoben",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "dpa-AFX via cash.ch",
-    "quelle_url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
+    "boersenschluss": "11.12.2026",
+    "quelle": "TechFlow; Finviz",
+    "quelle_url": "https://techflowpost.com/en-US/newsletter/149462/us-stocks-close-nasdaq-up-109-dow-down-31-broadcom-up-87"
    },
    {
     "nr": 20,
-    "markt": "DAX",
+    "markt": "Nasdaq 100",
     "richtung": "Verlierer",
-    "name": "Siemens Energy",
-    "ticker": "ENR",
-    "veraenderung_pct": -2.5,
-    "grund": "Gewinnmitnahmen bei KI-Werten",
+    "name": "Strategy",
+    "ticker": "MSTR",
+    "veraenderung_pct": -6.5,
+    "grund": "Grund nicht erhoben (Bitcoin unter 50.000 USD)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "dpa-AFX via cash.ch",
-    "quelle_url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
+    "boersenschluss": "11.12.2026",
+    "quelle": "TechFlow",
+    "quelle_url": "https://techflowpost.com/en-US/newsletter/149462/us-stocks-close-nasdaq-up-109-dow-down-31-broadcom-up-87"
    },
    {
     "nr": 21,
-    "markt": "DAX",
-    "richtung": "Verlierer",
-    "name": "Infineon",
-    "ticker": "IFX",
-    "veraenderung_pct": -1.7,
-    "grund": "Gewinnmitnahmen bei Tech-Werten",
+    "markt": "Nasdaq 100",
+    "richtung": "nicht erhoben",
+    "name": "Vollständige Rangliste",
+    "ticker": "–",
+    "veraenderung_pct": null,
+    "grund": "Top 5 Gewinner/Verlierer des Nasdaq 100 am 11.12. nicht gefunden",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "dpa-AFX via cash.ch",
-    "quelle_url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
+    "boersenschluss": "11.12.2026",
+    "quelle": "–",
+    "quelle_url": ""
    },
    {
     "nr": 22,
     "markt": "DAX",
     "richtung": "Verlierer",
-    "name": "Zalando",
-    "ticker": "ZAL",
-    "veraenderung_pct": -1.7,
-    "grund": "Deutsche Bank streicht Kaufempfehlung",
+    "name": "BASF",
+    "ticker": "BAS",
+    "veraenderung_pct": -2.87,
+    "grund": "Grund nicht erhoben; Banken und Energie schwach (investingLive)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "dpa-AFX via cash.ch",
-    "quelle_url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
+    "boersenschluss": "11.12.2026",
+    "quelle": "Trading Economics (Meldung „DAX schließt 1,40 % tiefer“)",
+    "quelle_url": "https://tradingeconomics.com/germany/stock-market/news/584954"
    },
    {
     "nr": 23,
-    "markt": "Euro Stoxx 50",
-    "richtung": "nicht erhoben",
-    "name": "Rangliste Euro Stoxx 50",
-    "ticker": "–",
-    "veraenderung_pct": null,
-    "grund": "nicht gefunden",
+    "markt": "DAX",
+    "richtung": "Verlierer",
+    "name": "Deutsche Post (DHL)",
+    "ticker": "DHL",
+    "veraenderung_pct": -2.78,
+    "grund": "Grund nicht erhoben; Banken und Energie schwach (investingLive)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Newsquawk",
-    "quelle_url": "https://www.newsquawk.com/headlines/european-closes-euro-stoxx-50--021-at-6208-dax-40-037-at-25908-ftse-100-049-at-10981-cac-40--022-at-8347-ftse-mib--037-at-49909-ibex-35--063-at-19466-psi--023-at-9624-smi-029-at-15173-aex-011-at-1118"
+    "boersenschluss": "11.12.2026",
+    "quelle": "Trading Economics (Meldung „DAX schließt 1,40 % tiefer“)",
+    "quelle_url": "https://tradingeconomics.com/germany/stock-market/news/584954"
    },
    {
     "nr": 24,
-    "markt": "Nikkei 225",
-    "richtung": "Gewinner",
-    "name": "Shift",
-    "ticker": "3697",
-    "veraenderung_pct": 7.61,
-    "grund": "Rangliste Prime-Markt laut Quelle",
+    "markt": "DAX",
+    "richtung": "Verlierer",
+    "name": "Allianz",
+    "ticker": "ALV",
+    "veraenderung_pct": -2.65,
+    "grund": "Grund nicht erhoben; Banken und Energie schwach (investingLive)",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "ad-hoc-news",
-    "quelle_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-2-70-lower-as-ai-shares-sell-off/70634183"
+    "boersenschluss": "11.12.2026",
+    "quelle": "Trading Economics (Meldung „DAX schließt 1,40 % tiefer“)",
+    "quelle_url": "https://tradingeconomics.com/germany/stock-market/news/584954"
    },
    {
     "nr": 25,
-    "markt": "Nikkei 225",
-    "richtung": "Gewinner",
-    "name": "Fujitsu",
-    "ticker": "6702",
-    "veraenderung_pct": 5.36,
-    "grund": "Rangliste Prime-Markt laut Quelle",
+    "markt": "DAX",
+    "richtung": "nicht erhoben",
+    "name": "Gewinner",
+    "ticker": "–",
+    "veraenderung_pct": null,
+    "grund": "DAX-Gewinner am 11.12. nicht gefunden",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "ad-hoc-news",
-    "quelle_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-2-70-lower-as-ai-shares-sell-off/70634183"
+    "boersenschluss": "11.12.2026",
+    "quelle": "–",
+    "quelle_url": ""
    },
    {
     "nr": 26,
-    "markt": "Nikkei 225",
-    "richtung": "Gewinner",
-    "name": "Nomura Research Institute",
-    "ticker": "4307",
-    "veraenderung_pct": 3.93,
-    "grund": "Rangliste Prime-Markt laut Quelle",
+    "markt": "Euro Stoxx 50",
+    "richtung": "nicht erhoben",
+    "name": "Gewinner und Verlierer",
+    "ticker": "–",
+    "veraenderung_pct": null,
+    "grund": "Rangliste am 11.12. nicht gefunden",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "ad-hoc-news",
-    "quelle_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-2-70-lower-as-ai-shares-sell-off/70634183"
+    "boersenschluss": "11.12.2026",
+    "quelle": "–",
+    "quelle_url": ""
    },
    {
     "nr": 27,
     "markt": "Nikkei 225",
     "richtung": "Verlierer",
-    "name": "Kokusai Electric",
-    "ticker": "6525",
-    "veraenderung_pct": -11.22,
-    "grund": "OpenAI-Bericht belastet Chipwerte",
+    "name": "SoftBank Group",
+    "ticker": "9984",
+    "veraenderung_pct": null,
+    "grund": "intraday bis ca. −7 %; Schlusskurs nicht erhoben; KI-Finanzierungssorgen",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "ad-hoc-news",
-    "quelle_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-2-70-lower-as-ai-shares-sell-off/70634183"
+    "boersenschluss": "11.12.2026",
+    "quelle": "IBTimes Australia",
+    "quelle_url": "https://www.ibtimes.com.au/japanese-shares-fall-ai-funding-rate-fears-1880273"
    },
    {
     "nr": 28,
     "markt": "Nikkei 225",
-    "richtung": "Verlierer",
-    "name": "Sumco",
-    "ticker": "3436",
-    "veraenderung_pct": -10.02,
-    "grund": "OpenAI-Bericht belastet Chipwerte",
+    "richtung": "nicht erhoben",
+    "name": "Advantest, Tokyo Electron, Kioxia",
+    "ticker": "–",
+    "veraenderung_pct": null,
+    "grund": "laut Quelle „deutlich“ gefallen, Prozentwerte nicht erhoben; Gewinner nicht erhoben",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "ad-hoc-news",
-    "quelle_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-2-70-lower-as-ai-shares-sell-off/70634183"
+    "boersenschluss": "11.12.2026",
+    "quelle": "IBTimes Australia",
+    "quelle_url": "https://www.ibtimes.com.au/japanese-shares-fall-ai-funding-rate-fears-1880273"
    },
    {
     "nr": 29,
-    "markt": "Nikkei 225",
-    "richtung": "Verlierer",
-    "name": "Resonac",
-    "ticker": "4004",
-    "veraenderung_pct": -9.99,
-    "grund": "OpenAI-Bericht belastet Chipwerte",
+    "markt": "Mag7 und ANT",
+    "richtung": "Tagesveränderung",
+    "name": "Apple",
+    "ticker": "AAPL",
+    "veraenderung_pct": -0.8,
+    "grund": "Grund nicht erhoben",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "ad-hoc-news",
-    "quelle_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-2-70-lower-as-ai-shares-sell-off/70634183"
+    "boersenschluss": "11.12.2026",
+    "quelle": "TechFlow (Bitget-Daten)",
+    "quelle_url": "https://techflowpost.com/en-US/newsletter/149462/us-stocks-close-nasdaq-up-109-dow-down-31-broadcom-up-87"
    },
    {
     "nr": 30,
     "markt": "Mag7 und ANT",
     "richtung": "Tagesveränderung",
-    "name": "Nvidia",
-    "ticker": "NVDA",
-    "veraenderung_pct": -7.81,
-    "grund": "138,81 USD; 10-Q verschoben (neue Frist 09.12.)",
+    "name": "Microsoft",
+    "ticker": "MSFT",
+    "veraenderung_pct": -0.4,
+    "grund": "Grund nicht erhoben",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Yahoo Finance; Hardware Busters",
-    "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    "boersenschluss": "11.12.2026",
+    "quelle": "TechFlow (Bitget-Daten)",
+    "quelle_url": "https://techflowpost.com/en-US/newsletter/149462/us-stocks-close-nasdaq-up-109-dow-down-31-broadcom-up-87"
    },
    {
     "nr": 31,
     "markt": "Mag7 und ANT",
-    "richtung": "nicht erhoben",
-    "name": "Microsoft",
-    "ticker": "MSFT",
-    "veraenderung_pct": null,
-    "grund": "Schluss nicht erhoben; intraday −3,3 %",
+    "richtung": "Tagesveränderung",
+    "name": "Alphabet (A)",
+    "ticker": "GOOGL",
+    "veraenderung_pct": -1.2,
+    "grund": "Grund nicht erhoben",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "TheStreet",
-    "quelle_url": "https://pro.thestreet.com/stock-market-today/openais-stall-hits-the-ai-trade-but-its-own-ecosystem-is-taking-the-worst-of-it"
+    "boersenschluss": "11.12.2026",
+    "quelle": "TechFlow (Bitget-Daten)",
+    "quelle_url": "https://techflowpost.com/en-US/newsletter/149462/us-stocks-close-nasdaq-up-109-dow-down-31-broadcom-up-87"
    },
    {
     "nr": 32,
     "markt": "Mag7 und ANT",
-    "richtung": "nicht erhoben",
-    "name": "Alphabet",
-    "ticker": "GOOGL",
-    "veraenderung_pct": null,
-    "grund": "Schluss nicht erhoben; intraday −1,8 %",
+    "richtung": "Tagesveränderung",
+    "name": "Amazon",
+    "ticker": "AMZN",
+    "veraenderung_pct": 1.0,
+    "grund": "Grund nicht erhoben",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "TheStreet",
-    "quelle_url": "https://pro.thestreet.com/stock-market-today/openais-stall-hits-the-ai-trade-but-its-own-ecosystem-is-taking-the-worst-of-it"
+    "boersenschluss": "11.12.2026",
+    "quelle": "TechFlow (Bitget-Daten)",
+    "quelle_url": "https://techflowpost.com/en-US/newsletter/149462/us-stocks-close-nasdaq-up-109-dow-down-31-broadcom-up-87"
    },
    {
     "nr": 33,
     "markt": "Mag7 und ANT",
-    "richtung": "nicht erhoben",
-    "name": "Amazon",
-    "ticker": "AMZN",
-    "veraenderung_pct": null,
-    "grund": "Schluss nicht erhoben; intraday −2,2 %",
+    "richtung": "Tagesveränderung",
+    "name": "Meta",
+    "ticker": "META",
+    "veraenderung_pct": 5.9,
+    "grund": "Grund nicht erhoben",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "TheStreet",
-    "quelle_url": "https://pro.thestreet.com/stock-market-today/openais-stall-hits-the-ai-trade-but-its-own-ecosystem-is-taking-the-worst-of-it"
+    "boersenschluss": "11.12.2026",
+    "quelle": "TechFlow (Bitget-Daten)",
+    "quelle_url": "https://techflowpost.com/en-US/newsletter/149462/us-stocks-close-nasdaq-up-109-dow-down-31-broadcom-up-87"
    },
    {
     "nr": 34,
     "markt": "Mag7 und ANT",
-    "richtung": "nicht erhoben",
-    "name": "Apple",
-    "ticker": "AAPL",
-    "veraenderung_pct": null,
-    "grund": "Schluss nicht erhoben; vorbörslich leicht im Plus",
+    "richtung": "Tagesveränderung",
+    "name": "Nvidia",
+    "ticker": "NVDA",
+    "veraenderung_pct": 1.6,
+    "grund": "10-Q am 09.12. eingereicht; Kontrollschwächen bestehen",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Reuters via Kitco",
-    "quelle_url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-futures-retreat-openai-report-rekindles-ai-concerns"
+    "boersenschluss": "11.12.2026",
+    "quelle": "TechFlow (Bitget-Daten)",
+    "quelle_url": "https://techflowpost.com/en-US/newsletter/149462/us-stocks-close-nasdaq-up-109-dow-down-31-broadcom-up-87"
    },
    {
     "nr": 35,
     "markt": "Mag7 und ANT",
-    "richtung": "nicht erhoben",
-    "name": "Meta",
-    "ticker": "META",
-    "veraenderung_pct": null,
+    "richtung": "Tagesveränderung",
+    "name": "Tesla",
+    "ticker": "TSLA",
+    "veraenderung_pct": 0.4,
     "grund": "Grund nicht erhoben",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "nicht erhoben",
-    "quelle_url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+    "boersenschluss": "11.12.2026",
+    "quelle": "TechFlow (Bitget-Daten)",
+    "quelle_url": "https://techflowpost.com/en-US/newsletter/149462/us-stocks-close-nasdaq-up-109-dow-down-31-broadcom-up-87"
    },
    {
     "nr": 36,
     "markt": "Mag7 und ANT",
-    "richtung": "nicht erhoben",
-    "name": "Tesla",
-    "ticker": "TSLA",
-    "veraenderung_pct": null,
-    "grund": "Schluss nicht erhoben; vorbörslich −2,8 %",
-    "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Reuters via Kitco",
-    "quelle_url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-futures-retreat-openai-report-rekindles-ai-concerns"
-   },
-   {
-    "nr": 37,
-    "markt": "Mag7 und ANT",
     "richtung": "Tagesveränderung",
     "name": "Anthropic",
     "ticker": "ANT",
-    "veraenderung_pct": 4.1,
-    "grund": "126,00 USD; Vortag Rekordschluss 121,04; Nasdaq-100 ab 21.12.",
+    "veraenderung_pct": 4.68,
+    "grund": "Schluss 121,64 USD; Woche −3,5 %; Lock-up 15.12.",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "Kiplinger; Investing.com-Kursleiste",
-    "quelle_url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+    "boersenschluss": "11.12.2026",
+    "quelle": "AAII; Finviz-Kursleiste",
+    "quelle_url": "https://www.aaii.com/investingideas/article/578355-why-anthropic-pbc8217s-ant-stock-is-down-569"
    },
    {
-    "nr": 38,
+    "nr": 37,
     "markt": "Volumen",
     "richtung": "nicht erhoben",
-    "name": "Volumen vs. 30-Tage-Schnitt",
+    "name": "Auffälliges Handelsvolumen",
     "ticker": "–",
     "veraenderung_pct": null,
-    "grund": "nicht gefunden; ANT 03.12.: 177,7 Mio. Aktien (Schnitt nicht erhoben)",
+    "grund": "Volumen gegenüber 30-Tage-Schnitt am 11.12. nicht gefunden",
     "volumen_vs_30t": null,
-    "boersenschluss": "04.12.2026",
-    "quelle": "24/7 Wall St.",
-    "quelle_url": "https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/"
+    "boersenschluss": "11.12.2026",
+    "quelle": "–",
+    "quelle_url": ""
    }
   ],
   "leitzinsen": [
    {
     "nr": 1,
     "notenbank": "Fed (USA)",
-    "satz_pct": 4.0,
-    "satz_text": "3,75–4,00 %",
-    "vorher_pct": null,
-    "letzte_aenderung": "nicht erhoben",
-    "naechster_termin": "08./09.12.2026 (Entscheid 09.12.; +0,25 zu 94,6 %, +0,50 zu 5,4 % laut CME FedWatch, 04.12.)",
-    "quelle": "Report K.1; CME FedWatch via Real Estate News 04.12.2026",
-    "quelle_url": "https://www.realestatenews.com/2026/12/04/fed-rate-hike-still-in-play-despite-disappointing-jobs-data"
+    "satz_pct": 4.25,
+    "satz_text": "4,00–4,25 %",
+    "vorher_pct": 4.0,
+    "letzte_aenderung": "09.12.2026: +0,25 (einstimmig)",
+    "naechster_termin": "Ende Januar 2027 (Termin nicht erhoben); Median Ende 2027: 4,50–4,75 % (2 weitere Erhöhungen)",
+    "quelle": "Greenleaf Trust; Central Banking, 09.12.2026",
+    "quelle_url": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/"
    },
    {
     "nr": 2,
@@ -3567,8 +3784,8 @@
     "satz_text": "4,00 %",
     "vorher_pct": 3.75,
     "letzte_aenderung": "05.11.2026: +0,25",
-    "naechster_termin": "17.12.2026",
-    "quelle": "investingLive, 05.11.2026; Termin: Morningstar, Finance Calendar",
+    "naechster_termin": "17.12.2026 (Händler erwarten Erhöhung, Reuters via Devdiscourse 11.12.)",
+    "quelle": "investingLive, 05.11.2026; Ausblick: Reuters via Devdiscourse 11.12.2026",
     "quelle_url": "https://investinglive.com/central-banks/bank-of-england-raises-the-bank-rate-to-4-00-as-expected-in-a-9-0-vote/"
    },
    {
@@ -3578,8 +3795,8 @@
     "satz_text": "2,50 %",
     "vorher_pct": 2.25,
     "letzte_aenderung": "10.09.2026: +0,25 (gültig ab 16.09.)",
-    "naechster_termin": "17.12.2026 (Markt erwartet +0,25 auf 2,75 %, Irish Times 15.11.)",
-    "quelle": "EZB, Pressemitteilung 10.09.2026; Termin: Morningstar, Finance Calendar",
+    "naechster_termin": "17.12.2026 (laut Reuters weithin erwartet: 3. Erhöhung 2026; Markt preist eine weitere bis Mitte 2027 ein)",
+    "quelle": "EZB, Pressemitteilung 10.09.2026; Ausblick: Reuters via Devdiscourse 11.12.2026",
     "quelle_url": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.mp260910~314e508016.en.html"
    },
    {
@@ -3589,7 +3806,7 @@
     "satz_text": "1,25 %",
     "vorher_pct": 1.0,
     "letzte_aenderung": "Sept. 2026: +0,25; 30.10. unverändert",
-    "naechster_termin": "18.12.2026",
+    "naechster_termin": "18.12.2026 (Händler sehen +0,25 als sicher, Reuters via Devdiscourse 11.12.)",
     "quelle": "CaixaBank Research 28.09.2026; Bank of Japan 30.10.2026",
     "quelle_url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales/japon-y"
    },
@@ -3599,10 +3816,10 @@
     "satz_pct": 0.0,
     "satz_text": "0,00 %",
     "vorher_pct": 0.0,
-    "letzte_aenderung": "Sept. 2026 unverändert",
-    "naechster_termin": "10.12.2026",
-    "quelle": "CaixaBank Research, 28.09.2026; Termin: Morningstar, Finance Calendar",
-    "quelle_url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales/japon-y"
+    "letzte_aenderung": "10.12.2026 unverändert (wie erwartet)",
+    "naechster_termin": "März 2027 (Termin nicht erhoben)",
+    "quelle": "investingLive; FXStreet, 10.12.2026",
+    "quelle_url": "https://investinglive.com/central-banks/snb-leaves-policy-rate-unchanged-at-0-in-december-meeting-as-widely-expected/"
    }
   ],
   "konzentration": [
